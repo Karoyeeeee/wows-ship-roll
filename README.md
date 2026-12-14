@@ -1,6 +1,8 @@
 # 战舰世界 · 组队抽船
 
-单文件网页小程序。直接双击 `index.html` 可以抽船；如果需要本机自动更新数据，请双击 `打开抽船.bat`。要让所有玩家自动拿到最新船池，建议用 GitHub Pages 在线发布（见下文“云端自动更新”）。
+在线版：<https://karoyeeeee.github.io/wows-ship-roll/>
+
+单文件网页小程序。直接双击 `index.html` 可以抽船；如果需要本机自动更新数据，请双击 `打开抽船.bat`。要让所有玩家自动拿到最新船池，请发在线版链接（见下文“云端自动更新”）。
 
 作者：来自B站：[蠢蠢欲动的太阳1](https://space.bilibili.com/6177822?spm_id_from=333.1007.0.0)
 
@@ -46,7 +48,7 @@ CS 开箱式抽取动画（约 6 秒）：
   2. 检查浩舰 ASIA 版本：变化时刷新 Yuyuko 直营服/国服船池、直营服白名单、浩舰稀有度 / 技能树 / F-雷达 / 配件，并重新生成 `index.html`；
   3. 数据有变化时提交回仓库；
   4. 把 `index.html` 部署到 GitHub Pages。
-- 玩家不需要再接收新文件：发给他们 Pages URL，每次打开或刷新就是最新船池。URL 形如 `https://<github用户名>.github.io/<仓库名>/`。
+- 玩家不需要再接收新文件：发给他们 Pages URL，每次打开或刷新就是最新船池。当前在线地址：<https://karoyeeeee.github.io/wows-ship-roll/>。
 - 这套云端流程不依赖本机客户端，也不依赖本机 Python。F / 雷达标记改成从浩舰 `get-ship-detail` 的 `specials` / `ability` 在线生成；当前 974 艘船的结果与之前从本机 `GameParams.data` 提取的结果一致（详见“船池与数据”）。
 - 免费方案需要公开仓库（GitHub Pages 和 Actions 在公开仓库上免费）；私有仓库的 Pages 可能需要付费计划且 Actions 分钟数有限。
 - 如果使用自己的域名，可在仓库 Pages 设置里绑定，然后给玩家新域名。工作流本身不需要改。
