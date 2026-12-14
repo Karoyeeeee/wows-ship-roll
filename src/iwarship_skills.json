@@ -1,0 +1,634 @@
+{
+ "source": "https://iwarship.net/wowsdb/skill",
+ "site": "https://iwarship.net/wowsdb/index",
+ "gameVersion": "0.15.11.0",
+ "versionId": 453,
+ "fetchedAt": "2026-12-15T01:57:20+08:00",
+ "classes": {
+  "Submarine": [
+   [
+    {
+     "id": "TRIGGER_PINGER_RELOAD_BUFF",
+     "name": "增强型声呐",
+     "cost": 1
+    },
+    {
+     "id": "TORPEDO_FLOODING_PROBABILITY",
+     "name": "进水专家",
+     "cost": 1
+    },
+    {
+     "id": "TRIGGER_CONS_RUDDER_TIME_COEFF",
+     "name": "舵手",
+     "cost": 1
+    },
+    {
+     "id": "DETECTION_AIMING",
+     "name": "优先目标",
+     "cost": 1
+    },
+    {
+     "id": "DETECTION_ALERT",
+     "name": "敌袭预警",
+     "cost": 1
+    }
+   ],
+   [
+    {
+     "id": "SUBMARINE_BATTERY_CAPACITY",
+     "name": "改进型蓄电池容量",
+     "cost": 2
+    },
+    {
+     "id": "TRIGGER_SEEN_TORPEDO_RELOAD",
+     "name": "鱼雷手训练",
+     "cost": 2
+    },
+    {
+     "id": "SUBMARINE_CONSUMABLES_DURATION",
+     "name": "消耗品强化",
+     "cost": 2
+    },
+    {
+     "id": "DEFENSE_CRIT_PROBABILITY",
+     "name": "预防性维护",
+     "cost": 2
+    },
+    {
+     "id": "MANEUVERABILITY",
+     "name": "背水一战",
+     "cost": 2
+    }
+   ],
+   [
+    {
+     "id": "TRIGGER_PINGER_SPEED_BUFF",
+     "name": "增强型脉冲发生器",
+     "cost": 3
+    },
+    {
+     "id": "SUBMARINE_HOLD_SECTORS",
+     "name": "声呐士官",
+     "cost": 3
+    },
+    {
+     "id": "SUBMARINE_CONSUMABLES_RELOAD",
+     "name": "消耗品专员",
+     "cost": 3
+    },
+    {
+     "id": "SUBMARINE_DANGER_ALERT",
+     "name": "戒备",
+     "cost": 3
+    },
+    {
+     "id": "CONSUMABLES_ADDITIONAL",
+     "name": "监督者",
+     "cost": 3
+    }
+   ],
+   [
+    {
+     "id": "ARMAMENT_RELOAD_SUBMARINE",
+     "name": "肾上腺素飙升",
+     "cost": 4
+    },
+    {
+     "id": "SUBMARINE_TORPEDO_PING_DAMAGE",
+     "name": "鱼雷瞄准大师",
+     "cost": 4
+    },
+    {
+     "id": "TRIGGER_CONS_SONAR_TIME_COEFF",
+     "name": "声呐专家",
+     "cost": 4
+    },
+    {
+     "id": "SUBMARINE_BATTERY_BURN_DOWN",
+     "name": "改进型蓄电池效率",
+     "cost": 4
+    },
+    {
+     "id": "SUBMARINE_SPEED",
+     "name": "增大型螺旋桨轴",
+     "cost": 4
+    }
+   ]
+  ],
+  "Destroyer": [
+   [
+    {
+     "id": "GM_TURN",
+     "name": "齿轮润滑",
+     "cost": 1
+    },
+    {
+     "id": "TORPEDO_FLOODING_PROBABILITY",
+     "name": "进水专家",
+     "cost": 1
+    },
+    {
+     "id": "CONSUMABLES_RELOAD",
+     "name": "消耗品专员",
+     "cost": 1
+    },
+    {
+     "id": "GM_SHELL_RELOAD",
+     "name": "火炮装填手",
+     "cost": 1
+    },
+    {
+     "id": "DETECTION_ALERT",
+     "name": "敌袭预警",
+     "cost": 1
+    },
+    {
+     "id": "DEFENSE_CRIT_PROBABILITY",
+     "name": "预防性维护",
+     "cost": 1
+    }
+   ],
+   [
+    {
+     "id": "HE_FIRE_PROBABILITY",
+     "name": "破坏专家",
+     "cost": 2
+    },
+    {
+     "id": "TORPEDO_SPEED",
+     "name": "鱼雷加速",
+     "cost": 2
+    },
+    {
+     "id": "CONSUMABLES_DURATION",
+     "name": "消耗品强化",
+     "cost": 2
+    },
+    {
+     "id": "AP_DAMAGE_DD",
+     "name": "特重型弹药",
+     "cost": 2
+    },
+    {
+     "id": "DETECTION_AIMING",
+     "name": "优先目标",
+     "cost": 2
+    },
+    {
+     "id": "MANEUVERABILITY",
+     "name": "背水一战",
+     "cost": 2
+    }
+   ],
+   [
+    {
+     "id": "GM_RELOAD_AA_DAMAGE_CONSTANT",
+     "name": "主炮组与防空专员",
+     "cost": 3
+    },
+    {
+     "id": "TORPEDO_RELOAD",
+     "name": "发射管装填手",
+     "cost": 3
+    },
+    {
+     "id": "ARMAMENT_RELOAD_AA_DAMAGE",
+     "name": "肾上腺素飙升",
+     "cost": 3
+    },
+    {
+     "id": "HE_PENETRATION",
+     "name": "高爆弹的惯性引信",
+     "cost": 3
+    },
+    {
+     "id": "CONSUMABLES_ADDITIONAL",
+     "name": "监督者",
+     "cost": 3
+    },
+    {
+     "id": "DEFENSE_HP",
+     "name": "生存专家",
+     "cost": 3
+    }
+   ],
+   [
+    {
+     "id": "GM_RANGE_AA_DAMAGE_BUBBLES",
+     "name": "主炮组与防空专家",
+     "cost": 4
+    },
+    {
+     "id": "TRIGGER_SPEED",
+     "name": "默默速行",
+     "cost": 4
+    },
+    {
+     "id": "DETECTION_DIRECTION",
+     "name": "无线电定位",
+     "cost": 4
+    },
+    {
+     "id": "TRIGGER_GM_RELOAD",
+     "name": "无畏斗士",
+     "cost": 4
+    },
+    {
+     "id": "DETECTION_VISIBILITY_RANGE",
+     "name": "隐蔽专家",
+     "cost": 4
+    },
+    {
+     "id": "TRIGGER_SPREADING",
+     "name": "眼花缭乱",
+     "cost": 4
+    }
+   ]
+  ],
+  "Cruiser": [
+   [
+    {
+     "id": "GM_TURN",
+     "name": "齿轮润滑",
+     "cost": 1
+    },
+    {
+     "id": "TORPEDO_SPEED",
+     "name": "鱼雷加速",
+     "cost": 1
+    },
+    {
+     "id": "CONSUMABLES_RELOAD",
+     "name": "消耗品专员",
+     "cost": 1
+    },
+    {
+     "id": "GM_SHELL_RELOAD",
+     "name": "火炮装填手",
+     "cost": 1
+    },
+    {
+     "id": "DETECTION_ALERT",
+     "name": "敌袭预警",
+     "cost": 1
+    },
+    {
+     "id": "MANEUVERABILITY",
+     "name": "背水一战",
+     "cost": 1
+    }
+   ],
+   [
+    {
+     "id": "HE_FIRE_PROBABILITY",
+     "name": "破坏专家",
+     "cost": 2
+    },
+    {
+     "id": "TORPEDO_RELOAD",
+     "name": "发射管装填手",
+     "cost": 2
+    },
+    {
+     "id": "CONSUMABLES_DURATION",
+     "name": "消耗品强化",
+     "cost": 2
+    },
+    {
+     "id": "CONSUMABLES_SPOTTER_UPGRADE",
+     "name": "空中之眼",
+     "cost": 2
+    },
+    {
+     "id": "DETECTION_AIMING",
+     "name": "优先目标",
+     "cost": 2
+    },
+    {
+     "id": "AA_PRIORITYSECTOR_DAMAGE_CONSTANT",
+     "name": "集火训练",
+     "cost": 2
+    }
+   ],
+   [
+    {
+     "id": "HE_SAP_DAMAGE",
+     "name": "重型高爆弹和半穿甲弹",
+     "cost": 3
+    },
+    {
+     "id": "TORPEDO_DAMAGE",
+     "name": "猛烈出击",
+     "cost": 3
+    },
+    {
+     "id": "ARMAMENT_RELOAD_AA_DAMAGE",
+     "name": "肾上腺素飙升",
+     "cost": 3
+    },
+    {
+     "id": "AP_DAMAGE_CA",
+     "name": "重型穿甲弹",
+     "cost": 3
+    },
+    {
+     "id": "CONSUMABLES_ADDITIONAL",
+     "name": "监督者",
+     "cost": 3
+    },
+    {
+     "id": "DEFENSE_HP",
+     "name": "生存专家",
+     "cost": 3
+    }
+   ],
+   [
+    {
+     "id": "TRIGGER_GM_ATBA_RELOAD_CA",
+     "name": "顶尖炮手",
+     "cost": 4
+    },
+    {
+     "id": "TRIGGER_SPEED_ACCURACY",
+     "name": "敌众我寡",
+     "cost": 4
+    },
+    {
+     "id": "DETECTION_DIRECTION",
+     "name": "无线电定位",
+     "cost": 4
+    },
+    {
+     "id": "HE_PENETRATION",
+     "name": "高爆弹的惯性引信",
+     "cost": 4
+    },
+    {
+     "id": "DETECTION_VISIBILITY_RANGE",
+     "name": "隐蔽专家",
+     "cost": 4
+    },
+    {
+     "id": "AA_DAMAGE_CONSTANT_BUBBLES",
+     "name": "对空防御和反潜作战专家",
+     "cost": 4
+    }
+   ]
+  ],
+  "Battleship": [
+   [
+    {
+     "id": "GM_SHELL_RELOAD",
+     "name": "火炮装填手",
+     "cost": 1
+    },
+    {
+     "id": "HE_FIRE_PROBABILITY",
+     "name": "破坏专家",
+     "cost": 1
+    },
+    {
+     "id": "CONSUMABLES_RELOAD",
+     "name": "消耗品专员",
+     "cost": 1
+    },
+    {
+     "id": "CONSUMABLES_CRASHCREW_REGENCREW_RELOAD",
+     "name": "紧急维修专员",
+     "cost": 1
+    },
+    {
+     "id": "DETECTION_ALERT",
+     "name": "敌袭预警",
+     "cost": 1
+    },
+    {
+     "id": "DEFENSE_CRIT_PROBABILITY",
+     "name": "预防性维护",
+     "cost": 1
+    }
+   ],
+   [
+    {
+     "id": "GM_TURN",
+     "name": "齿轮润滑",
+     "cost": 2
+    },
+    {
+     "id": "HE_PENETRATION",
+     "name": "高爆弹的惯性引信",
+     "cost": 2
+    },
+    {
+     "id": "TRIGGER_SPEED_BB",
+     "name": "隐蔽加速",
+     "cost": 2
+    },
+    {
+     "id": "DETECTION_TORPEDO_RANGE",
+     "name": "警觉性",
+     "cost": 2
+    },
+    {
+     "id": "DETECTION_AIMING",
+     "name": "优先目标",
+     "cost": 2
+    },
+    {
+     "id": "AA_DAMAGE_CONSTANT_BUBBLES",
+     "name": "对空防御和反潜作战专家",
+     "cost": 2
+    }
+   ],
+   [
+    {
+     "id": "AP_DAMAGE_BB",
+     "name": "超重型穿甲弹",
+     "cost": 3
+    },
+    {
+     "id": "ATBA_RANGE",
+     "name": "远程副炮组炮弹",
+     "cost": 3
+    },
+    {
+     "id": "ARMAMENT_RELOAD_AA_DAMAGE",
+     "name": "肾上腺素飙升",
+     "cost": 3
+    },
+    {
+     "id": "DEFENCE_CRIT_FIRE_FLOODING",
+     "name": "基本存活性",
+     "cost": 3
+    },
+    {
+     "id": "DEFENCE_UW",
+     "name": "改进型维修小组整备",
+     "cost": 3
+    },
+    {
+     "id": "AA_PRIORITYSECTOR_DAMAGE_CONSTANT",
+     "name": "集火训练",
+     "cost": 3
+    }
+   ],
+   [
+    {
+     "id": "TRIGGER_BURN_GM_RELOAD",
+     "name": "怒火满腔",
+     "cost": 4
+    },
+    {
+     "id": "ATBA_ACCURACY",
+     "name": "手动副炮组瞄准",
+     "cost": 4
+    },
+    {
+     "id": "TRIGGER_GM_ATBA_RELOAD_BB",
+     "name": "近距离作战",
+     "cost": 4
+    },
+    {
+     "id": "CONSUMABLES_CRASHCREW_REGENCREW_UPGRADE",
+     "name": "紧急维修专家",
+     "cost": 4
+    },
+    {
+     "id": "DETECTION_VISIBILITY_RANGE",
+     "name": "隐蔽专家",
+     "cost": 4
+    },
+    {
+     "id": "DEFENCE_FIRE_PROBABILITY",
+     "name": "防火专家",
+     "cost": 4
+    }
+   ]
+  ],
+  "AirCarrier": [
+   [
+    {
+     "id": "PLANES_FORSAGE_RENEWAL",
+     "name": "最后一搏",
+     "cost": 1
+    },
+    {
+     "id": "PLANES_FORSAGE_DURATION",
+     "name": "改进型引擎增压",
+     "cost": 1
+    },
+    {
+     "id": "PLANES_CONSUMABLES_SPEEDBOOSTER_RELOAD",
+     "name": "引擎技师",
+     "cost": 1
+    },
+    {
+     "id": "PLANES_RELOAD",
+     "name": "制空权",
+     "cost": 1
+    },
+    {
+     "id": "CONSUMABLES_FIGHTER_ADDITIONAL",
+     "name": "截击机指挥中心",
+     "cost": 1
+    },
+    {
+     "id": "PLANES_CONSUMABLES_CALLFIGHTERS_RANGE",
+     "name": "寻之击之",
+     "cost": 1
+    }
+   ],
+   [
+    {
+     "id": "PLANES_TORPEDO_ARMINGRANGE",
+     "name": "鱼雷轰炸机",
+     "cost": 2
+    },
+    {
+     "id": "PLANES_TORPEDO_SPEED",
+     "name": "空投鱼雷加速",
+     "cost": 2
+    },
+    {
+     "id": "PLANES_SPEED",
+     "name": "改进型引擎",
+     "cost": 2
+    },
+    {
+     "id": "AA_DAMAGE_CONSTANT_BUBBLES_CV",
+     "name": "副武器专家",
+     "cost": 2
+    },
+    {
+     "id": "PLANES_CONSUMABLES_CALLFIGHTERS_ADDITIONAL",
+     "name": "巡逻队长",
+     "cost": 2
+    }
+   ],
+   [
+    {
+     "id": "PLANES_AIMING_BOOST",
+     "name": "稳定瞄准",
+     "cost": 3
+    },
+    {
+     "id": "PLANES_AP_DAMAGE",
+     "name": "增强型穿甲弹药",
+     "cost": 3
+    },
+    {
+     "id": "HE_FIRE_PROBABILITY_CV",
+     "name": "起火专家",
+     "cost": 3
+    },
+    {
+     "id": "PLANES_DEFENSE_DAMAGE_CONSTANT",
+     "name": "飞机装甲",
+     "cost": 3
+    },
+    {
+     "id": "PLANES_HP",
+     "name": "生存专家",
+     "cost": 3
+    },
+    {
+     "id": "PLANES_CONSUMABLES_CALLFIGHTERS_UPGRADE",
+     "name": "截击机",
+     "cost": 3
+    }
+   ],
+   [
+    {
+     "id": "PLANES_DIVEBOMBER_SPEED",
+     "name": "轰炸机飞行控制",
+     "cost": 4
+    },
+    {
+     "id": "PLANES_TORPEDO_UW_REDUCED",
+     "name": "近发引信",
+     "cost": 4
+    },
+    {
+     "id": "ATBA_UPGRADE",
+     "name": "防御火力专家",
+     "cost": 4
+    },
+    {
+     "id": "PLANES_DEFENSE_DAMAGE_BUBBLES",
+     "name": "增强型飞机装甲",
+     "cost": 4
+    },
+    {
+     "id": "DETECTION_VISIBILITY_CRASHCREW",
+     "name": "隐蔽威胁",
+     "cost": 4
+    },
+    {
+     "id": "PLANES_CONSUMABLES_CALLFIGHTERS_PREPARATIONTIME",
+     "name": "迅速反应",
+     "cost": 4
+    }
+   ]
+  ]
+ }
+}

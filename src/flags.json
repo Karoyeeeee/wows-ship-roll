@@ -1,0 +1,5036 @@
+{
+ "gameVersion": "15.11.0.0.13699633",
+ "server": "ASIA",
+ "source": "World of Warships GameParams.data (local client)",
+ "extractedAt": "2026-12-14T21:37:07+08:00",
+ "flags": {
+  "PGSD737": {
+   "f": false,
+   "r": false
+  },
+  "PRSS108": {
+   "f": false,
+   "r": false
+  },
+  "PZSC719": {
+   "f": false,
+   "r": false
+  },
+  "PJSD706": {
+   "f": false,
+   "r": false
+  },
+  "PASA002": {
+   "f": false,
+   "r": false
+  },
+  "PASB210": {
+   "f": false,
+   "r": false
+  },
+  "PGSC010": {
+   "f": false,
+   "r": false
+  },
+  "PWSB010": {
+   "f": false,
+   "r": true
+  },
+  "PXSX045": {
+   "f": false,
+   "r": false
+  },
+  "PISD107": {
+   "f": false,
+   "r": false
+  },
+  "PZSB529": {
+   "f": false,
+   "r": false
+  },
+  "PXSC022": {
+   "f": false,
+   "r": false
+  },
+  "PBSD103": {
+   "f": false,
+   "r": false
+  },
+  "PZSB709": {
+   "f": false,
+   "r": false
+  },
+  "PISD110": {
+   "f": false,
+   "r": false
+  },
+  "PWSD907": {
+   "f": false,
+   "r": false
+  },
+  "PXSC005": {
+   "f": false,
+   "r": false
+  },
+  "PXSX023": {
+   "f": false,
+   "r": false
+  },
+  "PJSA718": {
+   "f": false,
+   "r": false
+  },
+  "PGSB208": {
+   "f": false,
+   "r": false
+  },
+  "PBSD506": {
+   "f": false,
+   "r": false
+  },
+  "PHSC110": {
+   "f": false,
+   "r": false
+  },
+  "PWSB016": {
+   "f": false,
+   "r": false
+  },
+  "PGSD103": {
+   "f": false,
+   "r": false
+  },
+  "PHSC109": {
+   "f": false,
+   "r": false
+  },
+  "PXSB020": {
+   "f": false,
+   "r": false
+  },
+  "PGSD105": {
+   "f": false,
+   "r": false
+  },
+  "PXSB030": {
+   "f": false,
+   "r": false
+  },
+  "PASA518": {
+   "f": false,
+   "r": false
+  },
+  "PHSC990": {
+   "f": false,
+   "r": false
+  },
+  "PFSC516": {
+   "f": false,
+   "r": false
+  },
+  "PXSD024": {
+   "f": false,
+   "r": false
+  },
+  "PISC517": {
+   "f": false,
+   "r": false
+  },
+  "PZSD110": {
+   "f": false,
+   "r": true
+  },
+  "PJSD206": {
+   "f": false,
+   "r": false
+  },
+  "PRSC508": {
+   "f": false,
+   "r": false
+  },
+  "PVSD015": {
+   "f": false,
+   "r": false
+  },
+  "PASD720": {
+   "f": false,
+   "r": false
+  },
+  "PJSC929": {
+   "f": false,
+   "r": false
+  },
+  "PWSC710": {
+   "f": false,
+   "r": true
+  },
+  "PXSB055": {
+   "f": false,
+   "r": false
+  },
+  "PRSB107": {
+   "f": false,
+   "r": false
+  },
+  "PASB018": {
+   "f": false,
+   "r": false
+  },
+  "PASC019": {
+   "f": false,
+   "r": true
+  },
+  "PSSC107": {
+   "f": true,
+   "r": false
+  },
+  "PJSC829": {
+   "f": false,
+   "r": false
+  },
+  "PXSX033": {
+   "f": false,
+   "r": false
+  },
+  "PRSB720": {
+   "f": false,
+   "r": false
+  },
+  "PRSC111": {
+   "f": false,
+   "r": true
+  },
+  "PVSD010": {
+   "f": true,
+   "r": false
+  },
+  "PJSD010": {
+   "f": false,
+   "r": false
+  },
+  "PWSD717": {
+   "f": false,
+   "r": false
+  },
+  "PJSD210": {
+   "f": false,
+   "r": false
+  },
+  "PRSD507": {
+   "f": false,
+   "r": false
+  },
+  "PWSB017": {
+   "f": false,
+   "r": false
+  },
+  "PISB109": {
+   "f": false,
+   "r": false
+  },
+  "PRSC818": {
+   "f": false,
+   "r": false
+  },
+  "PJSS720": {
+   "f": false,
+   "r": false
+  },
+  "PASA026": {
+   "f": false,
+   "r": false
+  },
+  "PASC505": {
+   "f": false,
+   "r": false
+  },
+  "PFSC107": {
+   "f": false,
+   "r": false
+  },
+  "PHSC107": {
+   "f": false,
+   "r": false
+  },
+  "PHSB016": {
+   "f": false,
+   "r": false
+  },
+  "PBSC110": {
+   "f": false,
+   "r": true
+  },
+  "PISB719": {
+   "f": false,
+   "r": false
+  },
+  "PVSD018": {
+   "f": true,
+   "r": false
+  },
+  "PJSS820": {
+   "f": false,
+   "r": false
+  },
+  "PASC508": {
+   "f": false,
+   "r": true
+  },
+  "PXSX026": {
+   "f": false,
+   "r": false
+  },
+  "PRSC503": {
+   "f": false,
+   "r": false
+  },
+  "PJSC590": {
+   "f": false,
+   "r": false
+  },
+  "PRSC003": {
+   "f": false,
+   "r": false
+  },
+  "PGSC109": {
+   "f": false,
+   "r": false
+  },
+  "PBSC910": {
+   "f": false,
+   "r": false
+  },
+  "PJSC718": {
+   "f": false,
+   "r": false
+  },
+  "PWSC101": {
+   "f": false,
+   "r": false
+  },
+  "PASC710": {
+   "f": false,
+   "r": true
+  },
+  "PGSB506": {
+   "f": false,
+   "r": false
+  },
+  "PASB718": {
+   "f": false,
+   "r": false
+  },
+  "PHSC105": {
+   "f": false,
+   "r": false
+  },
+  "PJSD007": {
+   "f": false,
+   "r": false
+  },
+  "PWSD729": {
+   "f": false,
+   "r": false
+  },
+  "PBSD110": {
+   "f": false,
+   "r": false
+  },
+  "PJSC707": {
+   "f": false,
+   "r": false
+  },
+  "PASD508": {
+   "f": false,
+   "r": false
+  },
+  "PASD719": {
+   "f": true,
+   "r": false
+  },
+  "PASD029": {
+   "f": false,
+   "r": false
+  },
+  "PGSB517": {
+   "f": false,
+   "r": false
+  },
+  "PZSD106": {
+   "f": false,
+   "r": false
+  },
+  "PASX005": {
+   "f": false,
+   "r": false
+  },
+  "PBSB547": {
+   "f": false,
+   "r": false
+  },
+  "PASB108": {
+   "f": false,
+   "r": false
+  },
+  "PISD710": {
+   "f": true,
+   "r": false
+  },
+  "PJSC013": {
+   "f": false,
+   "r": false
+  },
+  "PGSD209": {
+   "f": false,
+   "r": false
+  },
+  "PJSB526": {
+   "f": false,
+   "r": false
+  },
+  "PWSD510": {
+   "f": false,
+   "r": false
+  },
+  "PRSB518": {
+   "f": false,
+   "r": false
+  },
+  "PBSS110": {
+   "f": false,
+   "r": false
+  },
+  "PASB110": {
+   "f": false,
+   "r": false
+  },
+  "PBSD718": {
+   "f": false,
+   "r": false
+  },
+  "PISC105": {
+   "f": false,
+   "r": false
+  },
+  "PASD506": {
+   "f": false,
+   "r": false
+  },
+  "PWSD519": {
+   "f": false,
+   "r": false
+  },
+  "PJSA598": {
+   "f": false,
+   "r": false
+  },
+  "PSSB709": {
+   "f": true,
+   "r": false
+  },
+  "PJSC004": {
+   "f": false,
+   "r": false
+  },
+  "PGSC908": {
+   "f": false,
+   "r": false
+  },
+  "PBSB111": {
+   "f": false,
+   "r": false
+  },
+  "PVSC710": {
+   "f": true,
+   "r": false
+  },
+  "PJSB006": {
+   "f": false,
+   "r": false
+  },
+  "PJSD208": {
+   "f": false,
+   "r": false
+  },
+  "PGSB205": {
+   "f": false,
+   "r": false
+  },
+  "PISB909": {
+   "f": false,
+   "r": false
+  },
+  "PFSD108": {
+   "f": false,
+   "r": false
+  },
+  "PFSA506": {
+   "f": false,
+   "r": false
+  },
+  "PISC103": {
+   "f": false,
+   "r": false
+  },
+  "PJSD111": {
+   "f": true,
+   "r": false
+  },
+  "PASC538": {
+   "f": false,
+   "r": false
+  },
+  "PBSA518": {
+   "f": false,
+   "r": false
+  },
+  "PASD040": {
+   "f": false,
+   "r": false
+  },
+  "PASA507": {
+   "f": false,
+   "r": false
+  },
+  "PRSC523": {
+   "f": false,
+   "r": false
+  },
+  "PBSB510": {
+   "f": false,
+   "r": false
+  },
+  "PISB011": {
+   "f": true,
+   "r": false
+  },
+  "PRSB710": {
+   "f": true,
+   "r": false
+  },
+  "PASC014": {
+   "f": false,
+   "r": true
+  },
+  "PWSD610": {
+   "f": false,
+   "r": true
+  },
+  "PJSB730": {
+   "f": true,
+   "r": false
+  },
+  "PGSC502": {
+   "f": false,
+   "r": false
+  },
+  "PXSS107": {
+   "f": false,
+   "r": false
+  },
+  "PBSB998": {
+   "f": false,
+   "r": false
+  },
+  "PASC507": {
+   "f": false,
+   "r": true
+  },
+  "PRSC310": {
+   "f": false,
+   "r": true
+  },
+  "PWSD205": {
+   "f": false,
+   "r": false
+  },
+  "PUSC506": {
+   "f": false,
+   "r": false
+  },
+  "PBSB204": {
+   "f": false,
+   "r": false
+  },
+  "PRSC513": {
+   "f": false,
+   "r": false
+  },
+  "PJSC034": {
+   "f": false,
+   "r": false
+  },
+  "PFSD102": {
+   "f": false,
+   "r": false
+  },
+  "PBSB747": {
+   "f": false,
+   "r": false
+  },
+  "PXSX004": {
+   "f": false,
+   "r": false
+  },
+  "PASS108": {
+   "f": false,
+   "r": false
+  },
+  "PASA106": {
+   "f": false,
+   "r": false
+  },
+  "PGSA104": {
+   "f": false,
+   "r": false
+  },
+  "PASC005": {
+   "f": false,
+   "r": false
+  },
+  "PJSX701": {
+   "f": false,
+   "r": false
+  },
+  "PBSB727": {
+   "f": false,
+   "r": false
+  },
+  "PJSC510": {
+   "f": false,
+   "r": false
+  },
+  "PISC507": {
+   "f": false,
+   "r": false
+  },
+  "PVSC104": {
+   "f": false,
+   "r": false
+  },
+  "PRSD308": {
+   "f": false,
+   "r": false
+  },
+  "PASD005": {
+   "f": false,
+   "r": false
+  },
+  "PRSC505": {
+   "f": false,
+   "r": false
+  },
+  "PRSB528": {
+   "f": false,
+   "r": true
+  },
+  "PXSC051": {
+   "f": true,
+   "r": false
+  },
+  "PJSD209": {
+   "f": false,
+   "r": false
+  },
+  "PJSA006": {
+   "f": false,
+   "r": false
+  },
+  "PJSD106": {
+   "f": false,
+   "r": false
+  },
+  "PXSC122": {
+   "f": false,
+   "r": false
+  },
+  "PISD507": {
+   "f": false,
+   "r": false
+  },
+  "PRSB729": {
+   "f": true,
+   "r": false
+  },
+  "PXSD042": {
+   "f": true,
+   "r": false
+  },
+  "PXSD009": {
+   "f": false,
+   "r": false
+  },
+  "PJSB001": {
+   "f": false,
+   "r": false
+  },
+  "PFSD010": {
+   "f": false,
+   "r": false
+  },
+  "PVSC107": {
+   "f": true,
+   "r": false
+  },
+  "PASD027": {
+   "f": false,
+   "r": false
+  },
+  "PXSD004": {
+   "f": false,
+   "r": false
+  },
+  "PFSB506": {
+   "f": false,
+   "r": false
+  },
+  "PFSD508": {
+   "f": false,
+   "r": false
+  },
+  "PRSD718": {
+   "f": false,
+   "r": false
+  },
+  "PXSC009": {
+   "f": false,
+   "r": false
+  },
+  "PBSB210": {
+   "f": false,
+   "r": false
+  },
+  "PJSC709": {
+   "f": false,
+   "r": false
+  },
+  "PASC518": {
+   "f": false,
+   "r": false
+  },
+  "PGSD516": {
+   "f": false,
+   "r": false
+  },
+  "PGSB204": {
+   "f": false,
+   "r": false
+  },
+  "PBSB909": {
+   "f": false,
+   "r": false
+  },
+  "PBSB910": {
+   "f": false,
+   "r": false
+  },
+  "PSSC109": {
+   "f": true,
+   "r": false
+  },
+  "PXSD025": {
+   "f": false,
+   "r": false
+  },
+  "PISB508": {
+   "f": false,
+   "r": false
+  },
+  "PRSB111": {
+   "f": true,
+   "r": false
+  },
+  "PGSC720": {
+   "f": false,
+   "r": false
+  },
+  "PBSC206": {
+   "f": false,
+   "r": false
+  },
+  "PASB889": {
+   "f": false,
+   "r": false
+  },
+  "PJSC207": {
+   "f": false,
+   "r": false
+  },
+  "PXSC013": {
+   "f": false,
+   "r": false
+  },
+  "PRSB719": {
+   "f": false,
+   "r": false
+  },
+  "PBSB209": {
+   "f": false,
+   "r": false
+  },
+  "PZSD105": {
+   "f": false,
+   "r": false
+  },
+  "PFSD820": {
+   "f": true,
+   "r": false
+  },
+  "PXSX743": {
+   "f": false,
+   "r": false
+  },
+  "PGSB898": {
+   "f": false,
+   "r": false
+  },
+  "PGSB910": {
+   "f": false,
+   "r": false
+  },
+  "PJSC038": {
+   "f": false,
+   "r": false
+  },
+  "PJSC819": {
+   "f": false,
+   "r": false
+  },
+  "PZSC105": {
+   "f": false,
+   "r": false
+  },
+  "PVSD506": {
+   "f": false,
+   "r": false
+  },
+  "PJSX702": {
+   "f": false,
+   "r": false
+  },
+  "PHSD509": {
+   "f": false,
+   "r": false
+  },
+  "PJSD026": {
+   "f": false,
+   "r": false
+  },
+  "PXSC502": {
+   "f": false,
+   "r": false
+  },
+  "PASA538": {
+   "f": false,
+   "r": false
+  },
+  "PBSB110": {
+   "f": false,
+   "r": false
+  },
+  "PASC587": {
+   "f": false,
+   "r": true
+  },
+  "PBSB107": {
+   "f": false,
+   "r": false
+  },
+  "PASB918": {
+   "f": false,
+   "r": false
+  },
+  "PJSC749": {
+   "f": false,
+   "r": false
+  },
+  "PBSD598": {
+   "f": false,
+   "r": false
+  },
+  "PJSC919": {
+   "f": false,
+   "r": false
+  },
+  "PBSB920": {
+   "f": false,
+   "r": false
+  },
+  "PASC728": {
+   "f": false,
+   "r": false
+  },
+  "PJSB720": {
+   "f": false,
+   "r": false
+  },
+  "PBSC507": {
+   "f": false,
+   "r": true
+  },
+  "PGSA598": {
+   "f": false,
+   "r": false
+  },
+  "PVSC103": {
+   "f": false,
+   "r": false
+  },
+  "PBSS508": {
+   "f": false,
+   "r": false
+  },
+  "PASB518": {
+   "f": false,
+   "r": false
+  },
+  "PUSC013": {
+   "f": false,
+   "r": false
+  },
+  "PHSC720": {
+   "f": false,
+   "r": false
+  },
+  "PXSB027": {
+   "f": true,
+   "r": false
+  },
+  "PFSC506": {
+   "f": false,
+   "r": false
+  },
+  "PZSC729": {
+   "f": true,
+   "r": false
+  },
+  "PBSD106": {
+   "f": false,
+   "r": false
+  },
+  "PGSB599": {
+   "f": false,
+   "r": false
+  },
+  "PXSX001": {
+   "f": false,
+   "r": false
+  },
+  "PZSS716": {
+   "f": false,
+   "r": false
+  },
+  "PGSS110": {
+   "f": false,
+   "r": false
+  },
+  "PASB505": {
+   "f": false,
+   "r": false
+  },
+  "PBSB203": {
+   "f": false,
+   "r": false
+  },
+  "PISD105": {
+   "f": false,
+   "r": false
+  },
+  "PGSB109": {
+   "f": false,
+   "r": false
+  },
+  "PJSA012": {
+   "f": false,
+   "r": false
+  },
+  "PSSC102": {
+   "f": false,
+   "r": false
+  },
+  "PWSC017": {
+   "f": false,
+   "r": false
+  },
+  "PUSC015": {
+   "f": false,
+   "r": false
+  },
+  "PBSB208": {
+   "f": false,
+   "r": false
+  },
+  "PGSB538": {
+   "f": false,
+   "r": false
+  },
+  "PGSC718": {
+   "f": false,
+   "r": false
+  },
+  "PBSD503": {
+   "f": false,
+   "r": false
+  },
+  "PJSD006": {
+   "f": false,
+   "r": false
+  },
+  "PFSC507": {
+   "f": false,
+   "r": false
+  },
+  "PGSB908": {
+   "f": false,
+   "r": false
+  },
+  "PUSC997": {
+   "f": false,
+   "r": false
+  },
+  "PXSD023": {
+   "f": false,
+   "r": false
+  },
+  "PRSC001": {
+   "f": false,
+   "r": false
+  },
+  "PASC044": {
+   "f": false,
+   "r": false
+  },
+  "PISA508": {
+   "f": false,
+   "r": false
+  },
+  "PJSC705": {
+   "f": false,
+   "r": false
+  },
+  "PUSC018": {
+   "f": false,
+   "r": false
+  },
+  "PWSC015": {
+   "f": false,
+   "r": false
+  },
+  "PRSD207": {
+   "f": false,
+   "r": false
+  },
+  "PJSC905": {
+   "f": false,
+   "r": false
+  },
+  "PXSC501": {
+   "f": false,
+   "r": false
+  },
+  "PASC017": {
+   "f": false,
+   "r": true
+  },
+  "PHSC103": {
+   "f": false,
+   "r": false
+  },
+  "PGSD610": {
+   "f": false,
+   "r": false
+  },
+  "PASA598": {
+   "f": false,
+   "r": false
+  },
+  "PASB508": {
+   "f": false,
+   "r": false
+  },
+  "PBSA508": {
+   "f": false,
+   "r": false
+  },
+  "PXSX502": {
+   "f": false,
+   "r": false
+  },
+  "PRSB709": {
+   "f": false,
+   "r": false
+  },
+  "PBSC108": {
+   "f": false,
+   "r": true
+  },
+  "PGSD710": {
+   "f": false,
+   "r": false
+  },
+  "PGSC509": {
+   "f": false,
+   "r": false
+  },
+  "PBSB508": {
+   "f": false,
+   "r": false
+  },
+  "PFSC510": {
+   "f": false,
+   "r": false
+  },
+  "PRSD910": {
+   "f": false,
+   "r": false
+  },
+  "PJSD014": {
+   "f": false,
+   "r": false
+  },
+  "PVSC502": {
+   "f": false,
+   "r": false
+  },
+  "PVSD019": {
+   "f": true,
+   "r": false
+  },
+  "PHSB019": {
+   "f": false,
+   "r": false
+  },
+  "PXSX039": {
+   "f": false,
+   "r": false
+  },
+  "PASB509": {
+   "f": false,
+   "r": true
+  },
+  "PASC001": {
+   "f": false,
+   "r": false
+  },
+  "PGSA106": {
+   "f": false,
+   "r": false
+  },
+  "PASC738": {
+   "f": false,
+   "r": false
+  },
+  "PXSD037": {
+   "f": false,
+   "r": false
+  },
+  "PSSC105": {
+   "f": false,
+   "r": false
+  },
+  "PASD509": {
+   "f": false,
+   "r": false
+  },
+  "PASD704": {
+   "f": false,
+   "r": false
+  },
+  "PGSB111": {
+   "f": true,
+   "r": false
+  },
+  "PJSB920": {
+   "f": false,
+   "r": false
+  },
+  "PGSS108": {
+   "f": false,
+   "r": false
+  },
+  "PXSC003": {
+   "f": false,
+   "r": false
+  },
+  "PHSC102": {
+   "f": false,
+   "r": false
+  },
+  "PASS910": {
+   "f": false,
+   "r": false
+  },
+  "PBSC105": {
+   "f": false,
+   "r": false
+  },
+  "PBSB002": {
+   "f": false,
+   "r": false
+  },
+  "PRSD409": {
+   "f": false,
+   "r": false
+  },
+  "PFSC111": {
+   "f": true,
+   "r": false
+  },
+  "PRSB105": {
+   "f": false,
+   "r": false
+  },
+  "PXSD502": {
+   "f": false,
+   "r": false
+  },
+  "PISB110": {
+   "f": false,
+   "r": false
+  },
+  "PWSC016": {
+   "f": false,
+   "r": false
+  },
+  "PXSA008": {
+   "f": false,
+   "r": false
+  },
+  "PASB909": {
+   "f": false,
+   "r": false
+  },
+  "PASA915": {
+   "f": false,
+   "r": false
+  },
+  "PGSB719": {
+   "f": false,
+   "r": false
+  },
+  "PUSC017": {
+   "f": false,
+   "r": false
+  },
+  "PZSC101": {
+   "f": false,
+   "r": false
+  },
+  "PGSD518": {
+   "f": false,
+   "r": false
+  },
+  "PJSD003": {
+   "f": false,
+   "r": false
+  },
+  "PBSB810": {
+   "f": false,
+   "r": false
+  },
+  "PXSC004": {
+   "f": false,
+   "r": false
+  },
+  "PWSD920": {
+   "f": false,
+   "r": true
+  },
+  "PASC729": {
+   "f": false,
+   "r": true
+  },
+  "PASB506": {
+   "f": false,
+   "r": false
+  },
+  "PASD709": {
+   "f": false,
+   "r": true
+  },
+  "PXSS407": {
+   "f": false,
+   "r": false
+  },
+  "PASD891": {
+   "f": true,
+   "r": false
+  },
+  "PJSB705": {
+   "f": false,
+   "r": false
+  },
+  "PJSS518": {
+   "f": false,
+   "r": false
+  },
+  "PXSS507": {
+   "f": false,
+   "r": false
+  },
+  "PASB012": {
+   "f": false,
+   "r": false
+  },
+  "PXSD003": {
+   "f": false,
+   "r": false
+  },
+  "PGSD727": {
+   "f": false,
+   "r": false
+  },
+  "PXSD102": {
+   "f": false,
+   "r": false
+  },
+  "PJSC209": {
+   "f": false,
+   "r": false
+  },
+  "PHSB018": {
+   "f": false,
+   "r": false
+  },
+  "PBSB517": {
+   "f": false,
+   "r": false
+  },
+  "PASC509": {
+   "f": false,
+   "r": false
+  },
+  "PWSC019": {
+   "f": false,
+   "r": false
+  },
+  "PJSD598": {
+   "f": false,
+   "r": false
+  },
+  "PBSB503": {
+   "f": false,
+   "r": false
+  },
+  "PGSA111": {
+   "f": false,
+   "r": false
+  },
+  "PHSC101": {
+   "f": false,
+   "r": false
+  },
+  "PXSB009": {
+   "f": false,
+   "r": false
+  },
+  "PASD014": {
+   "f": false,
+   "r": false
+  },
+  "PJSC519": {
+   "f": false,
+   "r": false
+  },
+  "PFSB510": {
+   "f": false,
+   "r": false
+  },
+  "PASD021": {
+   "f": false,
+   "r": false
+  },
+  "PVSC108": {
+   "f": true,
+   "r": true
+  },
+  "PRSB509": {
+   "f": false,
+   "r": false
+  },
+  "PBSC526": {
+   "f": false,
+   "r": false
+  },
+  "PJSC710": {
+   "f": false,
+   "r": false
+  },
+  "PRSC528": {
+   "f": false,
+   "r": true
+  },
+  "PXSX044": {
+   "f": false,
+   "r": false
+  },
+  "PBSA204": {
+   "f": false,
+   "r": false
+  },
+  "PJSB708": {
+   "f": false,
+   "r": false
+  },
+  "PISB105": {
+   "f": false,
+   "r": false
+  },
+  "PRSC709": {
+   "f": true,
+   "r": false
+  },
+  "PASD810": {
+   "f": false,
+   "r": false
+  },
+  "PJSD719": {
+   "f": false,
+   "r": false
+  },
+  "PASD019": {
+   "f": false,
+   "r": false
+  },
+  "PASB001": {
+   "f": false,
+   "r": false
+  },
+  "PFSC720": {
+   "f": true,
+   "r": false
+  },
+  "PJSB559": {
+   "f": false,
+   "r": false
+  },
+  "PJSC018": {
+   "f": false,
+   "r": false
+  },
+  "PUSB710": {
+   "f": false,
+   "r": false
+  },
+  "PJSD889": {
+   "f": false,
+   "r": false
+  },
+  "PBSS910": {
+   "f": false,
+   "r": false
+  },
+  "PASC998": {
+   "f": false,
+   "r": true
+  },
+  "PRSB001": {
+   "f": false,
+   "r": false
+  },
+  "PJSA710": {
+   "f": false,
+   "r": false
+  },
+  "PGSB717": {
+   "f": false,
+   "r": false
+  },
+  "PGSD506": {
+   "f": false,
+   "r": false
+  },
+  "PJSD002": {
+   "f": false,
+   "r": false
+  },
+  "PXSX035": {
+   "f": false,
+   "r": false
+  },
+  "PJSB010": {
+   "f": false,
+   "r": false
+  },
+  "PASD002": {
+   "f": false,
+   "r": false
+  },
+  "PVSC109": {
+   "f": true,
+   "r": true
+  },
+  "PASB707": {
+   "f": false,
+   "r": false
+  },
+  "PBSC111": {
+   "f": true,
+   "r": true
+  },
+  "PRSD210": {
+   "f": false,
+   "r": false
+  },
+  "PISC109": {
+   "f": false,
+   "r": false
+  },
+  "PASA110": {
+   "f": false,
+   "r": false
+  },
+  "PZSC518": {
+   "f": false,
+   "r": false
+  },
+  "PFSC109": {
+   "f": false,
+   "r": false
+  },
+  "PASS510": {
+   "f": false,
+   "r": false
+  },
+  "PXSD001": {
+   "f": false,
+   "r": false
+  },
+  "PZSC529": {
+   "f": false,
+   "r": false
+  },
+  "PRSD109": {
+   "f": false,
+   "r": false
+  },
+  "PBSD517": {
+   "f": false,
+   "r": false
+  },
+  "PFSD107": {
+   "f": false,
+   "r": false
+  },
+  "PZSB909": {
+   "f": false,
+   "r": false
+  },
+  "PRSC002": {
+   "f": false,
+   "r": false
+  },
+  "PGSD720": {
+   "f": false,
+   "r": false
+  },
+  "PRSC525": {
+   "f": false,
+   "r": false
+  },
+  "PWSD509": {
+   "f": false,
+   "r": false
+  },
+  "PRSD104": {
+   "f": false,
+   "r": false
+  },
+  "PGSD110": {
+   "f": false,
+   "r": false
+  },
+  "PGSC108": {
+   "f": false,
+   "r": false
+  },
+  "PBSD102": {
+   "f": false,
+   "r": false
+  },
+  "PASC002": {
+   "f": false,
+   "r": false
+  },
+  "PASD597": {
+   "f": false,
+   "r": false
+  },
+  "PVSC110": {
+   "f": true,
+   "r": true
+  },
+  "PHSC710": {
+   "f": false,
+   "r": false
+  },
+  "PASB599": {
+   "f": false,
+   "r": false
+  },
+  "PISC505": {
+   "f": false,
+   "r": false
+  },
+  "PBSS106": {
+   "f": false,
+   "r": false
+  },
+  "PWSD990": {
+   "f": false,
+   "r": false
+  },
+  "PFSC810": {
+   "f": false,
+   "r": false
+  },
+  "PRSC538": {
+   "f": false,
+   "r": false
+  },
+  "PASC597": {
+   "f": false,
+   "r": false
+  },
+  "PHSB017": {
+   "f": false,
+   "r": false
+  },
+  "PASS210": {
+   "f": false,
+   "r": false
+  },
+  "PASB034": {
+   "f": false,
+   "r": false
+  },
+  "PASB940": {
+   "f": true,
+   "r": false
+  },
+  "PGSB107": {
+   "f": false,
+   "r": false
+  },
+  "PRSC910": {
+   "f": false,
+   "r": true
+  },
+  "PVSB508": {
+   "f": false,
+   "r": false
+  },
+  "PFSC108": {
+   "f": false,
+   "r": false
+  },
+  "PJSC026": {
+   "f": false,
+   "r": false
+  },
+  "PXSX016": {
+   "f": false,
+   "r": false
+  },
+  "PGSC910": {
+   "f": false,
+   "r": false
+  },
+  "PASA004": {
+   "f": false,
+   "r": false
+  },
+  "PZSD104": {
+   "f": false,
+   "r": false
+  },
+  "PZSD728": {
+   "f": true,
+   "r": false
+  },
+  "PASB729": {
+   "f": false,
+   "r": false
+  },
+  "PJSC007": {
+   "f": false,
+   "r": false
+  },
+  "PISB810": {
+   "f": false,
+   "r": false
+  },
+  "PGSB610": {
+   "f": false,
+   "r": false
+  },
+  "PWSC018": {
+   "f": false,
+   "r": false
+  },
+  "PBSB609": {
+   "f": false,
+   "r": false
+  },
+  "PASC003": {
+   "f": false,
+   "r": false
+  },
+  "PBSC888": {
+   "f": false,
+   "r": true
+  },
+  "PXSC027": {
+   "f": true,
+   "r": true
+  },
+  "PGSB209": {
+   "f": false,
+   "r": false
+  },
+  "PASX904": {
+   "f": false,
+   "r": false
+  },
+  "PZSD102": {
+   "f": false,
+   "r": false
+  },
+  "PWSD102": {
+   "f": false,
+   "r": false
+  },
+  "PGSC016": {
+   "f": false,
+   "r": false
+  },
+  "PBSA510": {
+   "f": false,
+   "r": false
+  },
+  "PZSB509": {
+   "f": false,
+   "r": false
+  },
+  "PWSD719": {
+   "f": false,
+   "r": true
+  },
+  "PGSB508": {
+   "f": false,
+   "r": false
+  },
+  "PGSC598": {
+   "f": false,
+   "r": false
+  },
+  "PZSA508": {
+   "f": false,
+   "r": false
+  },
+  "PJSC208": {
+   "f": false,
+   "r": false
+  },
+  "PFSD018": {
+   "f": false,
+   "r": false
+  },
+  "PISB106": {
+   "f": false,
+   "r": false
+  },
+  "PRSD810": {
+   "f": false,
+   "r": false
+  },
+  "PASC007": {
+   "f": false,
+   "r": false
+  },
+  "PSSC106": {
+   "f": false,
+   "r": false
+  },
+  "PJSD710": {
+   "f": false,
+   "r": false
+  },
+  "PZSB519": {
+   "f": false,
+   "r": false
+  },
+  "PWSB719": {
+   "f": false,
+   "r": false
+  },
+  "PBSC107": {
+   "f": false,
+   "r": false
+  },
+  "PASC106": {
+   "f": false,
+   "r": false
+  },
+  "PASA898": {
+   "f": false,
+   "r": false
+  },
+  "PJSC918": {
+   "f": false,
+   "r": false
+  },
+  "PGSB920": {
+   "f": false,
+   "r": false
+  },
+  "PGSD107": {
+   "f": false,
+   "r": false
+  },
+  "PFSB528": {
+   "f": false,
+   "r": false
+  },
+  "PFSC210": {
+   "f": false,
+   "r": false
+  },
+  "PJSA910": {
+   "f": false,
+   "r": false
+  },
+  "PRSD505": {
+   "f": false,
+   "r": false
+  },
+  "PJSD004": {
+   "f": false,
+   "r": false
+  },
+  "PJSA009": {
+   "f": false,
+   "r": false
+  },
+  "PISD103": {
+   "f": false,
+   "r": false
+  },
+  "PRSC518": {
+   "f": false,
+   "r": false
+  },
+  "PJSB507": {
+   "f": false,
+   "r": false
+  },
+  "PBSC516": {
+   "f": false,
+   "r": false
+  },
+  "PGSD108": {
+   "f": false,
+   "r": false
+  },
+  "PVSB710": {
+   "f": true,
+   "r": false
+  },
+  "PZSD518": {
+   "f": false,
+   "r": false
+  },
+  "PRSC109": {
+   "f": false,
+   "r": true
+  },
+  "PXSB506": {
+   "f": false,
+   "r": false
+  },
+  "PASB209": {
+   "f": false,
+   "r": false
+  },
+  "PJSB003": {
+   "f": false,
+   "r": false
+  },
+  "PGSC717": {
+   "f": false,
+   "r": false
+  },
+  "PGSC516": {
+   "f": false,
+   "r": false
+  },
+  "PFSC710": {
+   "f": false,
+   "r": false
+  },
+  "PGSS210": {
+   "f": false,
+   "r": false
+  },
+  "PSSC104": {
+   "f": false,
+   "r": false
+  },
+  "PZSC107": {
+   "f": false,
+   "r": false
+  },
+  "PJSC720": {
+   "f": false,
+   "r": false
+  },
+  "PASB920": {
+   "f": false,
+   "r": false
+  },
+  "PASB720": {
+   "f": false,
+   "r": true
+  },
+  "PRSB516": {
+   "f": false,
+   "r": false
+  },
+  "PBSB717": {
+   "f": false,
+   "r": false
+  },
+  "PRSB819": {
+   "f": false,
+   "r": false
+  },
+  "PXSD011": {
+   "f": false,
+   "r": false
+  },
+  "PJSD912": {
+   "f": false,
+   "r": false
+  },
+  "PFSB111": {
+   "f": false,
+   "r": false
+  },
+  "PFSB104": {
+   "f": false,
+   "r": false
+  },
+  "PASA015": {
+   "f": false,
+   "r": false
+  },
+  "PISC590": {
+   "f": false,
+   "r": false
+  },
+  "PBSB106": {
+   "f": false,
+   "r": false
+  },
+  "PJSC717": {
+   "f": false,
+   "r": false
+  },
+  "PJSC729": {
+   "f": false,
+   "r": false
+  },
+  "PUSC516": {
+   "f": false,
+   "r": false
+  },
+  "PASA006": {
+   "f": false,
+   "r": false
+  },
+  "PRSD710": {
+   "f": false,
+   "r": false
+  },
+  "PJSB707": {
+   "f": false,
+   "r": false
+  },
+  "PGSB110": {
+   "f": false,
+   "r": false
+  },
+  "PRSC980": {
+   "f": false,
+   "r": true
+  },
+  "PFSB709": {
+   "f": false,
+   "r": false
+  },
+  "PZSD708": {
+   "f": false,
+   "r": false
+  },
+  "PJSA108": {
+   "f": false,
+   "r": false
+  },
+  "PISS110": {
+   "f": true,
+   "r": false
+  },
+  "PGSD106": {
+   "f": false,
+   "r": false
+  },
+  "PVSB019": {
+   "f": true,
+   "r": false
+  },
+  "PISD106": {
+   "f": false,
+   "r": false
+  },
+  "PJSB916": {
+   "f": false,
+   "r": false
+  },
+  "PJSA110": {
+   "f": false,
+   "r": false
+  },
+  "PGSC529": {
+   "f": false,
+   "r": false
+  },
+  "PASB810": {
+   "f": false,
+   "r": false
+  },
+  "PASD519": {
+   "f": false,
+   "r": false
+  },
+  "PUSC014": {
+   "f": false,
+   "r": false
+  },
+  "PISD109": {
+   "f": false,
+   "r": false
+  },
+  "PGSB518": {
+   "f": false,
+   "r": false
+  },
+  "PFSC103": {
+   "f": false,
+   "r": false
+  },
+  "PRSC107": {
+   "f": false,
+   "r": false
+  },
+  "PRSD517": {
+   "f": false,
+   "r": false
+  },
+  "PWSC718": {
+   "f": false,
+   "r": false
+  },
+  "PXSD026": {
+   "f": false,
+   "r": false
+  },
+  "PRSA508": {
+   "f": false,
+   "r": false
+  },
+  "PASA918": {
+   "f": false,
+   "r": false
+  },
+  "PASC020": {
+   "f": false,
+   "r": true
+  },
+  "PZSC710": {
+   "f": false,
+   "r": false
+  },
+  "PASX003": {
+   "f": false,
+   "r": false
+  },
+  "PGSC899": {
+   "f": false,
+   "r": false
+  },
+  "PUSC016": {
+   "f": false,
+   "r": false
+  },
+  "PGSC517": {
+   "f": false,
+   "r": false
+  },
+  "PISS108": {
+   "f": true,
+   "r": false
+  },
+  "PRSA110": {
+   "f": false,
+   "r": false
+  },
+  "PISC106": {
+   "f": false,
+   "r": false
+  },
+  "PBSC103": {
+   "f": false,
+   "r": false
+  },
+  "PISS106": {
+   "f": true,
+   "r": false
+  },
+  "PJSC037": {
+   "f": false,
+   "r": false
+  },
+  "PWSD110": {
+   "f": false,
+   "r": false
+  },
+  "PASC024": {
+   "f": false,
+   "r": false
+  },
+  "PXSA005": {
+   "f": false,
+   "r": false
+  },
+  "PZSD508": {
+   "f": false,
+   "r": false
+  },
+  "PBSB527": {
+   "f": false,
+   "r": false
+  },
+  "PRSC548": {
+   "f": false,
+   "r": false
+  },
+  "PUSC012": {
+   "f": false,
+   "r": false
+  },
+  "PXSB017": {
+   "f": false,
+   "r": false
+  },
+  "PSSC729": {
+   "f": true,
+   "r": false
+  },
+  "PXSB101": {
+   "f": false,
+   "r": false
+  },
+  "PBSD717": {
+   "f": false,
+   "r": false
+  },
+  "PISD509": {
+   "f": false,
+   "r": false
+  },
+  "PGSC920": {
+   "f": false,
+   "r": false
+  },
+  "PHSC708": {
+   "f": false,
+   "r": false
+  },
+  "PGSD111": {
+   "f": false,
+   "r": false
+  },
+  "PASA508": {
+   "f": false,
+   "r": false
+  },
+  "PASB528": {
+   "f": false,
+   "r": false
+  },
+  "PZSC910": {
+   "f": false,
+   "r": false
+  },
+  "PGSD717": {
+   "f": false,
+   "r": false
+  },
+  "PISB710": {
+   "f": false,
+   "r": false
+  },
+  "PASC109": {
+   "f": false,
+   "r": true
+  },
+  "PGSD208": {
+   "f": false,
+   "r": false
+  },
+  "PASA010": {
+   "f": false,
+   "r": false
+  },
+  "PZSC508": {
+   "f": false,
+   "r": false
+  },
+  "PJSC507": {
+   "f": false,
+   "r": false
+  },
+  "PXSX037": {
+   "f": false,
+   "r": false
+  },
+  "PBSS108": {
+   "f": false,
+   "r": false
+  },
+  "PRSB909": {
+   "f": false,
+   "r": false
+  },
+  "PASD529": {
+   "f": false,
+   "r": true
+  },
+  "PRSC105": {
+   "f": false,
+   "r": false
+  },
+  "PRSB103": {
+   "f": false,
+   "r": false
+  },
+  "PASC210": {
+   "f": false,
+   "r": true
+  },
+  "PRSD108": {
+   "f": false,
+   "r": false
+  },
+  "PZSB708": {
+   "f": false,
+   "r": false
+  },
+  "PFSB908": {
+   "f": false,
+   "r": false
+  },
+  "PGSC103": {
+   "f": false,
+   "r": false
+  },
+  "PGSC817": {
+   "f": false,
+   "r": false
+  },
+  "PFSB538": {
+   "f": false,
+   "r": false
+  },
+  "PISC110": {
+   "f": false,
+   "r": false
+  },
+  "PASB910": {
+   "f": false,
+   "r": false
+  },
+  "PFSC104": {
+   "f": false,
+   "r": false
+  },
+  "PBSB207": {
+   "f": false,
+   "r": false
+  },
+  "PISB505": {
+   "f": false,
+   "r": false
+  },
+  "PBSB737": {
+   "f": false,
+   "r": false
+  },
+  "PBSA718": {
+   "f": false,
+   "r": false
+  },
+  "PGSC104": {
+   "f": false,
+   "r": false
+  },
+  "PWSS710": {
+   "f": false,
+   "r": false
+  },
+  "PISB104": {
+   "f": false,
+   "r": false
+  },
+  "PJSD728": {
+   "f": false,
+   "r": false
+  },
+  "PBSB918": {
+   "f": false,
+   "r": false
+  },
+  "PZSD103": {
+   "f": false,
+   "r": false
+  },
+  "PGSA510": {
+   "f": false,
+   "r": false
+  },
+  "PASB740": {
+   "f": true,
+   "r": false
+  },
+  "PASB006": {
+   "f": false,
+   "r": false
+  },
+  "PJSC727": {
+   "f": false,
+   "r": false
+  },
+  "PFSB508": {
+   "f": false,
+   "r": false
+  },
+  "PWSB509": {
+   "f": false,
+   "r": false
+  },
+  "PRSS999": {
+   "f": false,
+   "r": false
+  },
+  "PJSB891": {
+   "f": true,
+   "r": false
+  },
+  "PASD910": {
+   "f": false,
+   "r": false
+  },
+  "PFSC101": {
+   "f": false,
+   "r": false
+  },
+  "PXSC012": {
+   "f": false,
+   "r": false
+  },
+  "PJSB509": {
+   "f": false,
+   "r": false
+  },
+  "PRSS106": {
+   "f": false,
+   "r": false
+  },
+  "PXSB008": {
+   "f": false,
+   "r": false
+  },
+  "PFSC730": {
+   "f": false,
+   "r": false
+  },
+  "PGSB507": {
+   "f": false,
+   "r": false
+  },
+  "PISC104": {
+   "f": false,
+   "r": false
+  },
+  "PISC717": {
+   "f": true,
+   "r": false
+  },
+  "PSSC508": {
+   "f": true,
+   "r": false
+  },
+  "PRSC208": {
+   "f": false,
+   "r": true
+  },
+  "PJSD219": {
+   "f": false,
+   "r": false
+  },
+  "PWSB015": {
+   "f": false,
+   "r": false
+  },
+  "PWSB014": {
+   "f": false,
+   "r": false
+  },
+  "PXSC102": {
+   "f": false,
+   "r": false
+  },
+  "PFSB599": {
+   "f": false,
+   "r": false
+  },
+  "PZSC509": {
+   "f": false,
+   "r": false
+  },
+  "PJSA002": {
+   "f": false,
+   "r": false
+  },
+  "PSSB710": {
+   "f": true,
+   "r": false
+  },
+  "PASC208": {
+   "f": false,
+   "r": true
+  },
+  "PASD610": {
+   "f": false,
+   "r": false
+  },
+  "PXSC016": {
+   "f": false,
+   "r": false
+  },
+  "PSSC506": {
+   "f": false,
+   "r": false
+  },
+  "PHSC010": {
+   "f": false,
+   "r": false
+  },
+  "PXSB015": {
+   "f": false,
+   "r": false
+  },
+  "PZSC918": {
+   "f": false,
+   "r": false
+  },
+  "PBSA108": {
+   "f": false,
+   "r": false
+  },
+  "PJSB506": {
+   "f": false,
+   "r": false
+  },
+  "PGSB708": {
+   "f": false,
+   "r": false
+  },
+  "PJSB999": {
+   "f": true,
+   "r": false
+  },
+  "PASS208": {
+   "f": false,
+   "r": false
+  },
+  "PISC111": {
+   "f": false,
+   "r": false
+  },
+  "PUSC001": {
+   "f": false,
+   "r": false
+  },
+  "PASC045": {
+   "f": false,
+   "r": false
+  },
+  "PJSB021": {
+   "f": false,
+   "r": false
+  },
+  "PASC599": {
+   "f": false,
+   "r": true
+  },
+  "PASB891": {
+   "f": true,
+   "r": false
+  },
+  "PBSC558": {
+   "f": false,
+   "r": false
+  },
+  "PFSB110": {
+   "f": false,
+   "r": false
+  },
+  "PHSC998": {
+   "f": false,
+   "r": false
+  },
+  "PGSC519": {
+   "f": false,
+   "r": false
+  },
+  "PASD038": {
+   "f": false,
+   "r": false
+  },
+  "PISB718": {
+   "f": false,
+   "r": false
+  },
+  "PBSB105": {
+   "f": false,
+   "r": false
+  },
+  "PJSC737": {
+   "f": false,
+   "r": false
+  },
+  "PWSD103": {
+   "f": false,
+   "r": false
+  },
+  "PASC006": {
+   "f": false,
+   "r": true
+  },
+  "PRSD208": {
+   "f": false,
+   "r": false
+  },
+  "PISC107": {
+   "f": false,
+   "r": false
+  },
+  "PASB708": {
+   "f": false,
+   "r": false
+  },
+  "PZSD719": {
+   "f": false,
+   "r": false
+  },
+  "PASB517": {
+   "f": false,
+   "r": false
+  },
+  "PASB017": {
+   "f": false,
+   "r": false
+  },
+  "PGSB999": {
+   "f": true,
+   "r": false
+  },
+  "PRSC568": {
+   "f": false,
+   "r": false
+  },
+  "PBSC719": {
+   "f": false,
+   "r": true
+  },
+  "PZSC908": {
+   "f": false,
+   "r": false
+  },
+  "PASC810": {
+   "f": false,
+   "r": false
+  },
+  "PFSB108": {
+   "f": false,
+   "r": false
+  },
+  "PFSC209": {
+   "f": false,
+   "r": false
+  },
+  "PASD899": {
+   "f": true,
+   "r": false
+  },
+  "PGSB989": {
+   "f": false,
+   "r": false
+  },
+  "PRSB109": {
+   "f": false,
+   "r": false
+  },
+  "PJSD017": {
+   "f": false,
+   "r": false
+  },
+  "PXSB103": {
+   "f": false,
+   "r": false
+  },
+  "PWSD209": {
+   "f": false,
+   "r": true
+  },
+  "PBSB104": {
+   "f": false,
+   "r": false
+  },
+  "PJSB510": {
+   "f": false,
+   "r": false
+  },
+  "PXSC052": {
+   "f": false,
+   "r": false
+  },
+  "PASD710": {
+   "f": true,
+   "r": false
+  },
+  "PGSC506": {
+   "f": false,
+   "r": false
+  },
+  "PFSB105": {
+   "f": false,
+   "r": false
+  },
+  "PGSD104": {
+   "f": false,
+   "r": false
+  },
+  "PXSS207": {
+   "f": false,
+   "r": false
+  },
+  "PGSC106": {
+   "f": false,
+   "r": false
+  },
+  "PHSC108": {
+   "f": false,
+   "r": false
+  },
+  "PBSC718": {
+   "f": false,
+   "r": true
+  },
+  "PBSC528": {
+   "f": false,
+   "r": true
+  },
+  "PXSS307": {
+   "f": false,
+   "r": false
+  },
+  "PRSD001": {
+   "f": false,
+   "r": false
+  },
+  "PBSD519": {
+   "f": false,
+   "r": false
+  },
+  "PGSB598": {
+   "f": false,
+   "r": false
+  },
+  "PJSC210": {
+   "f": false,
+   "r": false
+  },
+  "PISC908": {
+   "f": false,
+   "r": false
+  },
+  "PISD104": {
+   "f": false,
+   "r": false
+  },
+  "PGSC019": {
+   "f": false,
+   "r": false
+  },
+  "PGSC110": {
+   "f": false,
+   "r": false
+  },
+  "PVSC102": {
+   "f": false,
+   "r": false
+  },
+  "PXSD041": {
+   "f": false,
+   "r": false
+  },
+  "PXSB005": {
+   "f": false,
+   "r": false
+  },
+  "PJSA017": {
+   "f": false,
+   "r": false
+  },
+  "PJSC012": {
+   "f": false,
+   "r": false
+  },
+  "PASB808": {
+   "f": false,
+   "r": false
+  },
+  "PASD913": {
+   "f": false,
+   "r": false
+  },
+  "PBSC101": {
+   "f": false,
+   "r": false
+  },
+  "PRSC506": {
+   "f": false,
+   "r": false
+  },
+  "PBSC708": {
+   "f": false,
+   "r": true
+  },
+  "PISC897": {
+   "f": false,
+   "r": false
+  },
+  "PJSD890": {
+   "f": false,
+   "r": false
+  },
+  "PVSB718": {
+   "f": false,
+   "r": false
+  },
+  "PRSC102": {
+   "f": false,
+   "r": false
+  },
+  "PRSC710": {
+   "f": false,
+   "r": false
+  },
+  "PRSD103": {
+   "f": false,
+   "r": false
+  },
+  "PUSD709": {
+   "f": false,
+   "r": false
+  },
+  "PZSC718": {
+   "f": false,
+   "r": false
+  },
+  "PASC707": {
+   "f": false,
+   "r": false
+  },
+  "PASA108": {
+   "f": false,
+   "r": false
+  },
+  "PFSD105": {
+   "f": false,
+   "r": false
+  },
+  "PHSC106": {
+   "f": false,
+   "r": false
+  },
+  "PGSD109": {
+   "f": false,
+   "r": false
+  },
+  "PJSC708": {
+   "f": false,
+   "r": false
+  },
+  "PFSC719": {
+   "f": true,
+   "r": false
+  },
+  "PZSC919": {
+   "f": false,
+   "r": false
+  },
+  "PGSD990": {
+   "f": false,
+   "r": false
+  },
+  "PISB107": {
+   "f": false,
+   "r": false
+  },
+  "PASB998": {
+   "f": false,
+   "r": false
+  },
+  "PXSA807": {
+   "f": false,
+   "r": false
+  },
+  "PXSB004": {
+   "f": false,
+   "r": false
+  },
+  "PXSB021": {
+   "f": false,
+   "r": false
+  },
+  "PVSD016": {
+   "f": false,
+   "r": false
+  },
+  "PGSC891": {
+   "f": false,
+   "r": false
+  },
+  "PBSB103": {
+   "f": false,
+   "r": false
+  },
+  "PISC739": {
+   "f": true,
+   "r": false
+  },
+  "PRSD205": {
+   "f": false,
+   "r": false
+  },
+  "PGSD707": {
+   "f": false,
+   "r": false
+  },
+  "PBSA106": {
+   "f": false,
+   "r": false
+  },
+  "PBSC920": {
+   "f": false,
+   "r": true
+  },
+  "PISC101": {
+   "f": false,
+   "r": false
+  },
+  "PGSC728": {
+   "f": false,
+   "r": false
+  },
+  "PSSD719": {
+   "f": true,
+   "r": false
+  },
+  "PFSD506": {
+   "f": false,
+   "r": false
+  },
+  "PZSD910": {
+   "f": false,
+   "r": false
+  },
+  "PJSB519": {
+   "f": false,
+   "r": false
+  },
+  "PJSC005": {
+   "f": false,
+   "r": false
+  },
+  "PWSD206": {
+   "f": false,
+   "r": false
+  },
+  "PASC719": {
+   "f": false,
+   "r": false
+  },
+  "PFSB507": {
+   "f": false,
+   "r": false
+  },
+  "PFSD605": {
+   "f": false,
+   "r": false
+  },
+  "PVSC105": {
+   "f": false,
+   "r": false
+  },
+  "PFSC508": {
+   "f": false,
+   "r": false
+  },
+  "PJSC810": {
+   "f": false,
+   "r": false
+  },
+  "PGSD529": {
+   "f": false,
+   "r": false
+  },
+  "PWSB019": {
+   "f": false,
+   "r": true
+  },
+  "PBSB537": {
+   "f": false,
+   "r": false
+  },
+  "PJSC719": {
+   "f": false,
+   "r": false
+  },
+  "PXSB504": {
+   "f": false,
+   "r": false
+  },
+  "PBSC716": {
+   "f": false,
+   "r": false
+  },
+  "PSSC719": {
+   "f": true,
+   "r": false
+  },
+  "PJSB210": {
+   "f": false,
+   "r": false
+  },
+  "PXSB003": {
+   "f": false,
+   "r": false
+  },
+  "PASA908": {
+   "f": false,
+   "r": false
+  },
+  "PASD505": {
+   "f": false,
+   "r": false
+  },
+  "PXSX040": {
+   "f": false,
+   "r": false
+  },
+  "PUSC509": {
+   "f": false,
+   "r": false
+  },
+  "PGSC890": {
+   "f": false,
+   "r": false
+  },
+  "PBSD107": {
+   "f": false,
+   "r": false
+  },
+  "PRSS508": {
+   "f": false,
+   "r": false
+  },
+  "PRSC106": {
+   "f": false,
+   "r": false
+  },
+  "PRSD919": {
+   "f": false,
+   "r": false
+  },
+  "PXSD056": {
+   "f": false,
+   "r": false
+  },
+  "PXSD010": {
+   "f": false,
+   "r": false
+  },
+  "PBSD108": {
+   "f": false,
+   "r": false
+  },
+  "PXSD043": {
+   "f": false,
+   "r": false
+  },
+  "PBSC505": {
+   "f": false,
+   "r": false
+  },
+  "PGSB203": {
+   "f": false,
+   "r": false
+  },
+  "PZSC109": {
+   "f": false,
+   "r": false
+  },
+  "PISC719": {
+   "f": false,
+   "r": false
+  },
+  "PJSB208": {
+   "f": false,
+   "r": false
+  },
+  "PASB527": {
+   "f": false,
+   "r": false
+  },
+  "PISC102": {
+   "f": false,
+   "r": false
+  },
+  "PXSB054": {
+   "f": false,
+   "r": false
+  },
+  "PJSB710": {
+   "f": false,
+   "r": false
+  },
+  "PASC016": {
+   "f": false,
+   "r": true
+  },
+  "PSSC103": {
+   "f": false,
+   "r": false
+  },
+  "PHSD708": {
+   "f": false,
+   "r": false
+  },
+  "PBSB526": {
+   "f": false,
+   "r": false
+  },
+  "PASB013": {
+   "f": false,
+   "r": false
+  },
+  "PASB719": {
+   "f": false,
+   "r": false
+  },
+  "PUSD503": {
+   "f": false,
+   "r": false
+  },
+  "PGSB106": {
+   "f": false,
+   "r": false
+  },
+  "PBSC707": {
+   "f": false,
+   "r": true
+  },
+  "PGSC105": {
+   "f": false,
+   "r": false
+  },
+  "PXSD022": {
+   "f": false,
+   "r": false
+  },
+  "PBSD719": {
+   "f": false,
+   "r": false
+  },
+  "PUSD507": {
+   "f": false,
+   "r": false
+  },
+  "PXSB016": {
+   "f": false,
+   "r": false
+  },
+  "PGSB206": {
+   "f": false,
+   "r": false
+  },
+  "PHSD610": {
+   "f": false,
+   "r": false
+  },
+  "PVSD014": {
+   "f": false,
+   "r": false
+  },
+  "PFSC819": {
+   "f": true,
+   "r": false
+  },
+  "PISB509": {
+   "f": false,
+   "r": false
+  },
+  "PXSD008": {
+   "f": false,
+   "r": false
+  },
+  "PASB930": {
+   "f": false,
+   "r": true
+  },
+  "PASC891": {
+   "f": true,
+   "r": true
+  },
+  "PGSS510": {
+   "f": false,
+   "r": false
+  },
+  "PGSA990": {
+   "f": false,
+   "r": false
+  },
+  "PXSD018": {
+   "f": false,
+   "r": false
+  },
+  "PUSC710": {
+   "f": false,
+   "r": true
+  },
+  "PRSC515": {
+   "f": false,
+   "r": false
+  },
+  "PVSC508": {
+   "f": true,
+   "r": false
+  },
+  "PZSD598": {
+   "f": false,
+   "r": false
+  },
+  "PHSC104": {
+   "f": false,
+   "r": false
+  },
+  "PFSB518": {
+   "f": false,
+   "r": false
+  },
+  "PRSC108": {
+   "f": false,
+   "r": true
+  },
+  "PJSA518": {
+   "f": false,
+   "r": false
+  },
+  "PRSB110": {
+   "f": false,
+   "r": false
+  },
+  "PRSS110": {
+   "f": false,
+   "r": false
+  },
+  "PXSD015": {
+   "f": false,
+   "r": false
+  },
+  "PGSB928": {
+   "f": false,
+   "r": false
+  },
+  "PXSD020": {
+   "f": false,
+   "r": false
+  },
+  "PBSC104": {
+   "f": false,
+   "r": false
+  },
+  "PJSB111": {
+   "f": true,
+   "r": false
+  },
+  "PBSC909": {
+   "f": false,
+   "r": true
+  },
+  "PBSC207": {
+   "f": false,
+   "r": false
+  },
+  "PBSC548": {
+   "f": false,
+   "r": false
+  },
+  "PZSD111": {
+   "f": false,
+   "r": true
+  },
+  "PUSD510": {
+   "f": false,
+   "r": false
+  },
+  "PZSB710": {
+   "f": false,
+   "r": false
+  },
+  "PJSB539": {
+   "f": false,
+   "r": false
+  },
+  "PFSD104": {
+   "f": false,
+   "r": false
+  },
+  "PWSD910": {
+   "f": false,
+   "r": false
+  },
+  "PXSB001": {
+   "f": false,
+   "r": false
+  },
+  "PXSD103": {
+   "f": false,
+   "r": false
+  },
+  "PWSD208": {
+   "f": false,
+   "r": true
+  },
+  "PBSA710": {
+   "f": false,
+   "r": false
+  },
+  "PFSD718": {
+   "f": false,
+   "r": false
+  },
+  "PJSA015": {
+   "f": false,
+   "r": false
+  },
+  "PGSD210": {
+   "f": false,
+   "r": false
+  },
+  "PGSB818": {
+   "f": false,
+   "r": false
+  },
+  "PJSC205": {
+   "f": false,
+   "r": false
+  },
+  "PXSD007": {
+   "f": false,
+   "r": false
+  },
+  "PASD039": {
+   "f": false,
+   "r": false
+  },
+  "PXSX024": {
+   "f": false,
+   "r": false
+  },
+  "PVSB720": {
+   "f": true,
+   "r": false
+  },
+  "PJSB018": {
+   "f": false,
+   "r": false
+  },
+  "PGSC706": {
+   "f": false,
+   "r": false
+  },
+  "PZSC110": {
+   "f": false,
+   "r": false
+  },
+  "PVSC507": {
+   "f": false,
+   "r": false
+  },
+  "PVSC106": {
+   "f": true,
+   "r": false
+  },
+  "PWSD106": {
+   "f": false,
+   "r": false
+  },
+  "PFSB909": {
+   "f": false,
+   "r": false
+  },
+  "PZSB719": {
+   "f": false,
+   "r": false
+  },
+  "PRSB108": {
+   "f": false,
+   "r": false
+  },
+  "PJSD025": {
+   "f": false,
+   "r": false
+  },
+  "PRSD110": {
+   "f": false,
+   "r": false
+  },
+  "PXSB011": {
+   "f": false,
+   "r": false
+  },
+  "PRSB508": {
+   "f": false,
+   "r": false
+  },
+  "PBSB610": {
+   "f": false,
+   "r": false
+  },
+  "PASC548": {
+   "f": false,
+   "r": false
+  },
+  "PWSC010": {
+   "f": false,
+   "r": false
+  },
+  "PISB510": {
+   "f": false,
+   "r": false
+  },
+  "PGSC111": {
+   "f": false,
+   "r": false
+  },
+  "PASB818": {
+   "f": false,
+   "r": false
+  },
+  "PWSD708": {
+   "f": false,
+   "r": false
+  },
+  "PSSC110": {
+   "f": true,
+   "r": false
+  },
+  "PISC990": {
+   "f": false,
+   "r": false
+  },
+  "PGSB503": {
+   "f": false,
+   "r": false
+  },
+  "PXSB023": {
+   "f": false,
+   "r": false
+  },
+  "PSSC108": {
+   "f": true,
+   "r": false
+  },
+  "PASB539": {
+   "f": false,
+   "r": false
+  },
+  "PFSB928": {
+   "f": false,
+   "r": false
+  },
+  "PRSA108": {
+   "f": false,
+   "r": false
+  },
+  "PWSD508": {
+   "f": false,
+   "r": true
+  },
+  "PFSD016": {
+   "f": false,
+   "r": false
+  },
+  "PGSB918": {
+   "f": false,
+   "r": false
+  },
+  "PXSX501": {
+   "f": false,
+   "r": false
+  },
+  "PFSC208": {
+   "f": false,
+   "r": false
+  },
+  "PJSC739": {
+   "f": false,
+   "r": false
+  },
+  "PZSC503": {
+   "f": false,
+   "r": false
+  },
+  "PRSC990": {
+   "f": false,
+   "r": true
+  },
+  "PJSD708": {
+   "f": false,
+   "r": false
+  },
+  "PRSD106": {
+   "f": false,
+   "r": false
+  },
+  "PVSB018": {
+   "f": true,
+   "r": false
+  },
+  "PRSC510": {
+   "f": false,
+   "r": true
+  },
+  "PGSA508": {
+   "f": false,
+   "r": false
+  },
+  "PZSC720": {
+   "f": false,
+   "r": false
+  },
+  "PGSC729": {
+   "f": false,
+   "r": false
+  },
+  "PWSD207": {
+   "f": false,
+   "r": false
+  },
+  "PVSB505": {
+   "f": false,
+   "r": false
+  },
+  "PISB908": {
+   "f": false,
+   "r": false
+  },
+  "PWSB018": {
+   "f": false,
+   "r": true
+  },
+  "PXSX017": {
+   "f": false,
+   "r": false
+  },
+  "PGSS206": {
+   "f": false,
+   "r": false
+  },
+  "PASB899": {
+   "f": false,
+   "r": false
+  },
+  "PXSD013": {
+   "f": false,
+   "r": false
+  },
+  "PGSD719": {
+   "f": false,
+   "r": false
+  },
+  "PJSD507": {
+   "f": false,
+   "r": false
+  },
+  "PASB208": {
+   "f": false,
+   "r": false
+  },
+  "PJSA106": {
+   "f": false,
+   "r": false
+  },
+  "PASS710": {
+   "f": true,
+   "r": false
+  },
+  "PBSB507": {
+   "f": false,
+   "r": false
+  },
+  "PFSD810": {
+   "f": false,
+   "r": false
+  },
+  "PGSC518": {
+   "f": false,
+   "r": false
+  },
+  "PUSB507": {
+   "f": false,
+   "r": false
+  },
+  "PASC610": {
+   "f": false,
+   "r": true
+  },
+  "PASX001": {
+   "f": false,
+   "r": false
+  },
+  "PXSX034": {
+   "f": false,
+   "r": false
+  },
+  "PSSC101": {
+   "f": false,
+   "r": false
+  },
+  "PVSB999": {
+   "f": true,
+   "r": false
+  },
+  "PGSC508": {
+   "f": false,
+   "r": false
+  },
+  "PISB708": {
+   "f": false,
+   "r": false
+  },
+  "PASA528": {
+   "f": false,
+   "r": false
+  },
+  "PXSD503": {
+   "f": false,
+   "r": false
+  },
+  "PJSA104": {
+   "f": false,
+   "r": false
+  },
+  "PBSB205": {
+   "f": false,
+   "r": false
+  },
+  "PRSB104": {
+   "f": false,
+   "r": false
+  },
+  "PASB507": {
+   "f": false,
+   "r": false
+  },
+  "PVSD017": {
+   "f": false,
+   "r": false
+  },
+  "PASA012": {
+   "f": false,
+   "r": false
+  },
+  "PJSC009": {
+   "f": false,
+   "r": false
+  },
+  "PXSC503": {
+   "f": false,
+   "r": false
+  },
+  "PISB108": {
+   "f": false,
+   "r": false
+  },
+  "PGSD519": {
+   "f": false,
+   "r": false
+  },
+  "PISC506": {
+   "f": false,
+   "r": false
+  },
+  "PFSD109": {
+   "f": false,
+   "r": false
+  },
+  "PASB519": {
+   "f": false,
+   "r": false
+  },
+  "PRSD909": {
+   "f": false,
+   "r": false
+  },
+  "PJSD005": {
+   "f": false,
+   "r": false
+  },
+  "PRSC104": {
+   "f": false,
+   "r": false
+  },
+  "PASC206": {
+   "f": false,
+   "r": false
+  },
+  "PXSD032": {
+   "f": false,
+   "r": false
+  },
+  "PFSD110": {
+   "f": false,
+   "r": false
+  },
+  "PRSC110": {
+   "f": false,
+   "r": true
+  },
+  "PGSB210": {
+   "f": false,
+   "r": false
+  },
+  "PJSD001": {
+   "f": false,
+   "r": false
+  },
+  "PGSC107": {
+   "f": false,
+   "r": false
+  },
+  "PGSD102": {
+   "f": false,
+   "r": false
+  },
+  "PFSC102": {
+   "f": false,
+   "r": false
+  },
+  "PASA910": {
+   "f": false,
+   "r": false
+  },
+  "PWSB909": {
+   "f": false,
+   "r": false
+  },
+  "PFSD103": {
+   "f": false,
+   "r": false
+  },
+  "PGSD207": {
+   "f": false,
+   "r": false
+  },
+  "PWSD705": {
+   "f": false,
+   "r": false
+  },
+  "PISC510": {
+   "f": false,
+   "r": false
+  },
+  "PASA510": {
+   "f": false,
+   "r": false
+  },
+  "PRSC606": {
+   "f": false,
+   "r": false
+  },
+  "PGSB310": {
+   "f": false,
+   "r": false
+  },
+  "PRSC719": {
+   "f": false,
+   "r": true
+  },
+  "PASC011": {
+   "f": true,
+   "r": true
+  },
+  "PRSA104": {
+   "f": false,
+   "r": false
+  },
+  "PRSC210": {
+   "f": false,
+   "r": true
+  },
+  "PGSB528": {
+   "f": false,
+   "r": false
+  },
+  "PFSD019": {
+   "f": false,
+   "r": false
+  },
+  "PGSA910": {
+   "f": false,
+   "r": false
+  },
+  "PASB510": {
+   "f": false,
+   "r": false
+  },
+  "PZSC730": {
+   "f": true,
+   "r": true
+  },
+  "PISC710": {
+   "f": false,
+   "r": false
+  },
+  "PJSC021": {
+   "f": true,
+   "r": false
+  },
+  "PASS206": {
+   "f": false,
+   "r": false
+  },
+  "PBSC106": {
+   "f": false,
+   "r": false
+  },
+  "PJSB906": {
+   "f": false,
+   "r": false
+  },
+  "PBSB505": {
+   "f": false,
+   "r": false
+  },
+  "PASC107": {
+   "f": false,
+   "r": false
+  },
+  "PJSA111": {
+   "f": false,
+   "r": false
+  },
+  "PISC607": {
+   "f": false,
+   "r": false
+  },
+  "PZSD506": {
+   "f": false,
+   "r": false
+  },
+  "PRSB818": {
+   "f": true,
+   "r": true
+  },
+  "PXSA010": {
+   "f": false,
+   "r": false
+  },
+  "PJSA920": {
+   "f": false,
+   "r": false
+  },
+  "PJSB007": {
+   "f": false,
+   "r": false
+  },
+  "PRSD105": {
+   "f": false,
+   "r": false
+  },
+  "PBSC102": {
+   "f": false,
+   "r": false
+  },
+  "PXSD019": {
+   "f": false,
+   "r": false
+  },
+  "PFSB918": {
+   "f": false,
+   "r": false
+  },
+  "PASC209": {
+   "f": false,
+   "r": true
+  },
+  "PJSB700": {
+   "f": false,
+   "r": false
+  },
+  "PASB919": {
+   "f": false,
+   "r": false
+  },
+  "PXSC010": {
+   "f": false,
+   "r": false
+  },
+  "PHSC019": {
+   "f": false,
+   "r": false
+  },
+  "PXSX025": {
+   "f": false,
+   "r": false
+  },
+  "PJSC503": {
+   "f": false,
+   "r": false
+  },
+  "PBSB908": {
+   "f": false,
+   "r": false
+  },
+  "PVSD710": {
+   "f": true,
+   "r": false
+  },
+  "PGSC710": {
+   "f": false,
+   "r": false
+  },
+  "PGSB207": {
+   "f": false,
+   "r": false
+  },
+  "PGSC018": {
+   "f": false,
+   "r": false
+  },
+  "PASD006": {
+   "f": false,
+   "r": false
+  },
+  "PGSC001": {
+   "f": false,
+   "r": false
+  },
+  "PJSB719": {
+   "f": false,
+   "r": false
+  },
+  "PBSB708": {
+   "f": false,
+   "r": false
+  },
+  "PISC108": {
+   "f": false,
+   "r": false
+  },
+  "PASC207": {
+   "f": false,
+   "r": false
+  },
+  "PJSA908": {
+   "f": false,
+   "r": false
+  },
+  "PISB805": {
+   "f": false,
+   "r": false
+  },
+  "PHSC988": {
+   "f": false,
+   "r": false
+  },
+  "PGSA110": {
+   "f": false,
+   "r": false
+  },
+  "PHSC508": {
+   "f": false,
+   "r": false
+  },
+  "PBSD510": {
+   "f": false,
+   "r": false
+  },
+  "PGSA506": {
+   "f": false,
+   "r": false
+  },
+  "PASD510": {
+   "f": false,
+   "r": false
+  },
+  "PASD013": {
+   "f": false,
+   "r": false
+  },
+  "PASB004": {
+   "f": false,
+   "r": false
+  },
+  "PASS110": {
+   "f": false,
+   "r": false
+  },
+  "PFSD710": {
+   "f": false,
+   "r": false
+  },
+  "PXSD031": {
+   "f": false,
+   "r": false
+  },
+  "PRSC215": {
+   "f": false,
+   "r": false
+  },
+  "PJSC890": {
+   "f": false,
+   "r": false
+  },
+  "PJSC520": {
+   "f": false,
+   "r": false
+  },
+  "PXSA002": {
+   "f": false,
+   "r": false
+  },
+  "PASB908": {
+   "f": false,
+   "r": false
+  },
+  "PASC510": {
+   "f": false,
+   "r": true
+  },
+  "PZSD108": {
+   "f": false,
+   "r": true
+  },
+  "PHSB010": {
+   "f": false,
+   "r": false
+  },
+  "PZSC717": {
+   "f": false,
+   "r": false
+  },
+  "PXSA003": {
+   "f": false,
+   "r": false
+  },
+  "PGSC002": {
+   "f": false,
+   "r": false
+  },
+  "PGSC996": {
+   "f": false,
+   "r": false
+  },
+  "PUSC810": {
+   "f": false,
+   "r": true
+  },
+  "PGSC809": {
+   "f": false,
+   "r": false
+  },
+  "PJSD518": {
+   "f": false,
+   "r": false
+  },
+  "PXSC999": {
+   "f": true,
+   "r": false
+  },
+  "PBSD605": {
+   "f": false,
+   "r": false
+  },
+  "PASC004": {
+   "f": false,
+   "r": false
+  },
+  "PJSB209": {
+   "f": false,
+   "r": false
+  },
+  "PFSC106": {
+   "f": false,
+   "r": false
+  },
+  "PJSC035": {
+   "f": false,
+   "r": false
+  },
+  "PXSC050": {
+   "f": false,
+   "r": false
+  },
+  "PZSC106": {
+   "f": false,
+   "r": false
+  },
+  "PASB598": {
+   "f": false,
+   "r": false
+  },
+  "PXSX043": {
+   "f": false,
+   "r": false
+  },
+  "PASB917": {
+   "f": false,
+   "r": false
+  },
+  "PFSD015": {
+   "f": false,
+   "r": false
+  },
+  "PBSB509": {
+   "f": false,
+   "r": false
+  },
+  "PASB730": {
+   "f": true,
+   "r": false
+  },
+  "PRSD111": {
+   "f": true,
+   "r": false
+  },
+  "PXSC001": {
+   "f": false,
+   "r": false
+  },
+  "PJSC015": {
+   "f": false,
+   "r": false
+  },
+  "PHSS710": {
+   "f": false,
+   "r": false
+  },
+  "PJSC008": {
+   "f": false,
+   "r": false
+  },
+  "PJSC206": {
+   "f": false,
+   "r": false
+  },
+  "PXSC121": {
+   "f": false,
+   "r": false
+  },
+  "PBSC208": {
+   "f": false,
+   "r": false
+  },
+  "PRSB510": {
+   "f": false,
+   "r": false
+  },
+  "PXSC011": {
+   "f": false,
+   "r": false
+  },
+  "PJSC769": {
+   "f": false,
+   "r": false
+  },
+  "PBSC020": {
+   "f": false,
+   "r": false
+  },
+  "PRSC610": {
+   "f": false,
+   "r": false
+  },
+  "PGSD910": {
+   "f": false,
+   "r": false
+  },
+  "PASA020": {
+   "f": false,
+   "r": false
+  },
+  "PRSB910": {
+   "f": false,
+   "r": false
+  },
+  "PISC707": {
+   "f": false,
+   "r": false
+  },
+  "PBSD105": {
+   "f": false,
+   "r": false
+  },
+  "PRSB106": {
+   "f": false,
+   "r": false
+  },
+  "PZSB539": {
+   "f": false,
+   "r": false
+  },
+  "PZSD729": {
+   "f": false,
+   "r": false
+  },
+  "PISB709": {
+   "f": false,
+   "r": false
+  },
+  "PXSA004": {
+   "f": false,
+   "r": false
+  },
+  "PSSD510": {
+   "f": true,
+   "r": false
+  },
+  "PASD037": {
+   "f": false,
+   "r": false
+  },
+  "PISB818": {
+   "f": false,
+   "r": false
+  },
+  "PXSD014": {
+   "f": false,
+   "r": false
+  },
+  "PZSD208": {
+   "f": false,
+   "r": false
+  },
+  "PFSD895": {
+   "f": false,
+   "r": false
+  },
+  "PFSB548": {
+   "f": false,
+   "r": false
+  },
+  "PGSB104": {
+   "f": false,
+   "r": false
+  },
+  "PJSB918": {
+   "f": false,
+   "r": false
+  },
+  "PBSC810": {
+   "f": false,
+   "r": false
+  },
+  "PBSC205": {
+   "f": false,
+   "r": false
+  },
+  "PJSC934": {
+   "f": false,
+   "r": false
+  },
+  "PRSD410": {
+   "f": false,
+   "r": false
+  },
+  "PJSC505": {
+   "f": false,
+   "r": false
+  },
+  "PASC108": {
+   "f": false,
+   "r": true
+  },
+  "PASC909": {
+   "f": false,
+   "r": true
+  },
+  "PRSD709": {
+   "f": false,
+   "r": false
+  },
+  "PGSC017": {
+   "f": false,
+   "r": false
+  },
+  "PGSB108": {
+   "f": false,
+   "r": false
+  },
+  "PFSB107": {
+   "f": false,
+   "r": false
+  },
+  "PJSC014": {
+   "f": false,
+   "r": false
+  },
+  "PJSC517": {
+   "f": false,
+   "r": false
+  },
+  "PWSD111": {
+   "f": false,
+   "r": false
+  },
+  "PXSC123": {
+   "f": false,
+   "r": false
+  },
+  "PFSB109": {
+   "f": false,
+   "r": false
+  },
+  "PJSA917": {
+   "f": false,
+   "r": false
+  },
+  "PXSC007": {
+   "f": false,
+   "r": false
+  },
+  "PJSB910": {
+   "f": true,
+   "r": false
+  },
+  "PBSC210": {
+   "f": false,
+   "r": false
+  },
+  "PASA920": {
+   "f": false,
+   "r": false
+  },
+  "PISC729": {
+   "f": false,
+   "r": false
+  },
+  "PASC111": {
+   "f": true,
+   "r": true
+  },
+  "PASC720": {
+   "f": true,
+   "r": true
+  },
+  "PXSB007": {
+   "f": false,
+   "r": false
+  },
+  "PFSD808": {
+   "f": false,
+   "r": false
+  },
+  "PGSS106": {
+   "f": false,
+   "r": false
+  },
+  "PWSD104": {
+   "f": false,
+   "r": false
+  },
+  "PBSA528": {
+   "f": false,
+   "r": false
+  },
+  "PXSD027": {
+   "f": true,
+   "r": true
+  },
+  "PBSD104": {
+   "f": false,
+   "r": false
+  },
+  "PBSC508": {
+   "f": false,
+   "r": false
+  },
+  "PVSB719": {
+   "f": true,
+   "r": false
+  },
+  "PRSC999": {
+   "f": false,
+   "r": false
+  },
+  "PGSD709": {
+   "f": false,
+   "r": false
+  },
+  "PFSC509": {
+   "f": false,
+   "r": false
+  },
+  "PGSB002": {
+   "f": false,
+   "r": false
+  },
+  "PJSB549": {
+   "f": false,
+   "r": false
+  },
+  "PASB008": {
+   "f": false,
+   "r": false
+  },
+  "PASA028": {
+   "f": false,
+   "r": false
+  },
+  "PUSC010": {
+   "f": false,
+   "r": false
+  },
+  "PJSD105": {
+   "f": false,
+   "r": false
+  },
+  "PXSB056": {
+   "f": false,
+   "r": false
+  },
+  "PXSD016": {
+   "f": false,
+   "r": false
+  },
+  "PBSC510": {
+   "f": false,
+   "r": true
+  },
+  "PASB109": {
+   "f": false,
+   "r": false
+  },
+  "PXSC006": {
+   "f": false,
+   "r": false
+  },
+  "PZSD718": {
+   "f": false,
+   "r": false
+  },
+  "PFSC896": {
+   "f": false,
+   "r": false
+  },
+  "PFSD106": {
+   "f": false,
+   "r": false
+  },
+  "PWSD210": {
+   "f": false,
+   "r": true
+  },
+  "PVSB990": {
+   "f": true,
+   "r": false
+  },
+  "PISD108": {
+   "f": false,
+   "r": false
+  },
+  "PASB538": {
+   "f": false,
+   "r": true
+  },
+  "PASC012": {
+   "f": false,
+   "r": false
+  },
+  "PRSC530": {
+   "f": false,
+   "r": false
+  },
+  "PVSC101": {
+   "f": false,
+   "r": false
+  },
+  "PGSB105": {
+   "f": false,
+   "r": false
+  },
+  "PJSB715": {
+   "f": false,
+   "r": false
+  },
+  "PVSA710": {
+   "f": false,
+   "r": false
+  },
+  "PGSC507": {
+   "f": false,
+   "r": false
+  },
+  "PBSA111": {
+   "f": false,
+   "r": false
+  },
+  "PZSD107": {
+   "f": false,
+   "r": false
+  },
+  "PBSC209": {
+   "f": false,
+   "r": false
+  },
+  "PHSB710": {
+   "f": false,
+   "r": false
+  },
+  "PXSB053": {
+   "f": true,
+   "r": false
+  },
+  "PBSC109": {
+   "f": false,
+   "r": true
+  },
+  "PRSC010": {
+   "f": false,
+   "r": false
+  },
+  "PUSC717": {
+   "f": false,
+   "r": false
+  },
+  "PFSC110": {
+   "f": false,
+   "r": false
+  },
+  "PJSB011": {
+   "f": false,
+   "r": false
+  },
+  "PRSA598": {
+   "f": false,
+   "r": false
+  },
+  "PXSC101": {
+   "f": false,
+   "r": false
+  },
+  "PISB720": {
+   "f": false,
+   "r": false
+  },
+  "PJSC598": {
+   "f": false,
+   "r": false
+  },
+  "PASC910": {
+   "f": false,
+   "r": true
+  },
+  "PHSC730": {
+   "f": false,
+   "r": false
+  },
+  "PXSC002": {
+   "f": false,
+   "r": false
+  },
+  "PASC528": {
+   "f": false,
+   "r": true
+  },
+  "PJSB888": {
+   "f": false,
+   "r": false
+  },
+  "PJSD207": {
+   "f": false,
+   "r": false
+  },
+  "PFSD017": {
+   "f": false,
+   "r": false
+  },
+  "PJSD718": {
+   "f": false,
+   "r": false
+  },
+  "PRSD206": {
+   "f": false,
+   "r": false
+  },
+  "PFSC708": {
+   "f": true,
+   "r": false
+  },
+  "PJSB013": {
+   "f": false,
+   "r": false
+  },
+  "PGSA610": {
+   "f": false,
+   "r": false
+  },
+  "PWSC014": {
+   "f": false,
+   "r": false
+  },
+  "PBSB206": {
+   "f": false,
+   "r": false
+  },
+  "PBSA910": {
+   "f": false,
+   "r": false
+  },
+  "PBSA210": {
+   "f": false,
+   "r": false
+  },
+  "PFSB596": {
+   "f": false,
+   "r": false
+  },
+  "PHSC509": {
+   "f": false,
+   "r": false
+  },
+  "PASD502": {
+   "f": false,
+   "r": false
+  },
+  "PRSC509": {
+   "f": false,
+   "r": true
+  },
+  "PWSD108": {
+   "f": false,
+   "r": false
+  },
+  "PWSD501": {
+   "f": false,
+   "r": false
+  },
+  "PRSB538": {
+   "f": false,
+   "r": false
+  },
+  "PASA104": {
+   "f": false,
+   "r": false
+  },
+  "PJSD012": {
+   "f": false,
+   "r": false
+  },
+  "PXSA001": {
+   "f": false,
+   "r": false
+  },
+  "PRSB739": {
+   "f": false,
+   "r": false
+  },
+  "PXSX047": {
+   "f": false,
+   "r": false
+  },
+  "PJSB799": {
+   "f": false,
+   "r": false
+  },
+  "PRSB717": {
+   "f": false,
+   "r": false
+  },
+  "PWSD710": {
+   "f": false,
+   "r": true
+  },
+  "PASB997": {
+   "f": false,
+   "r": false
+  },
+  "PFSC716": {
+   "f": false,
+   "r": false
+  },
+  "PASB820": {
+   "f": false,
+   "r": false
+  },
+  "PASC718": {
+   "f": false,
+   "r": true
+  },
+  "PRSC810": {
+   "f": false,
+   "r": false
+  },
+  "PJSD596": {
+   "f": false,
+   "r": false
+  },
+  "PRSD102": {
+   "f": false,
+   "r": false
+  },
+  "PUSC019": {
+   "f": false,
+   "r": false
+  },
+  "PGSD508": {
+   "f": false,
+   "r": false
+  },
+  "PISB519": {
+   "f": false,
+   "r": false
+  },
+  "PASA013": {
+   "f": false,
+   "r": false
+  },
+  "PASS106": {
+   "f": false,
+   "r": false
+  },
+  "PVSC708": {
+   "f": true,
+   "r": false
+  },
+  "PWSC506": {
+   "f": false,
+   "r": false
+  },
+  "PRSD107": {
+   "f": false,
+   "r": false
+  },
+  "PBSS710": {
+   "f": false,
+   "r": false
+  },
+  "PBSB108": {
+   "f": false,
+   "r": false
+  },
+  "PFSB106": {
+   "f": false,
+   "r": false
+  },
+  "PXSD017": {
+   "f": false,
+   "r": false
+  },
+  "PVSD013": {
+   "f": false,
+   "r": false
+  },
+  "PJSD891": {
+   "f": true,
+   "r": false
+  },
+  "PGSS208": {
+   "f": false,
+   "r": false
+  },
+  "PRSA106": {
+   "f": false,
+   "r": false
+  },
+  "PASD111": {
+   "f": true,
+   "r": false
+  },
+  "PASC920": {
+   "f": true,
+   "r": true
+  },
+  "PFSB898": {
+   "f": false,
+   "r": false
+  },
+  "PWSD109": {
+   "f": false,
+   "r": false
+  },
+  "PJSC610": {
+   "f": false,
+   "r": false
+  },
+  "PJSD510": {
+   "f": false,
+   "r": false
+  },
+  "PSSB719": {
+   "f": true,
+   "r": false
+  },
+  "PWSB504": {
+   "f": false,
+   "r": false
+  },
+  "PRSB505": {
+   "f": false,
+   "r": false
+  },
+  "PASC503": {
+   "f": false,
+   "r": false
+  },
+  "PJSD528": {
+   "f": false,
+   "r": false
+  },
+  "PASC717": {
+   "f": false,
+   "r": false
+  },
+  "PVSB010": {
+   "f": true,
+   "r": false
+  },
+  "PASB111": {
+   "f": true,
+   "r": false
+  },
+  "PXSD005": {
+   "f": false,
+   "r": false
+  },
+  "PRSC920": {
+   "f": false,
+   "r": true
+  },
+  "PBSC610": {
+   "f": false,
+   "r": false
+  },
+  "PUSD517": {
+   "f": false,
+   "r": false
+  },
+  "PSSB919": {
+   "f": true,
+   "r": false
+  },
+  "PGSA518": {
+   "f": false,
+   "r": false
+  },
+  "PASC708": {
+   "f": false,
+   "r": false
+  },
+  "PXSD002": {
+   "f": false,
+   "r": false
+  },
+  "PJSD024": {
+   "f": false,
+   "r": false
+  },
+  "PJSA011": {
+   "f": false,
+   "r": false
+  },
+  "PASB950": {
+   "f": true,
+   "r": false
+  },
+  "PGSB103": {
+   "f": false,
+   "r": false
+  },
+  "PXSD021": {
+   "f": false,
+   "r": false
+  },
+  "PJSD107": {
+   "f": false,
+   "r": false
+  },
+  "PFSB103": {
+   "f": false,
+   "r": false
+  },
+  "PBSB536": {
+   "f": false,
+   "r": false
+  },
+  "PJSB706": {
+   "f": false,
+   "r": false
+  },
+  "PWSD105": {
+   "f": false,
+   "r": false
+  },
+  "PRSC209": {
+   "f": false,
+   "r": true
+  },
+  "PISD102": {
+   "f": false,
+   "r": false
+  },
+  "PASD819": {
+   "f": true,
+   "r": false
+  },
+  "PZSC506": {
+   "f": false,
+   "r": false
+  },
+  "PJSB517": {
+   "f": false,
+   "r": false
+  },
+  "PJSS508": {
+   "f": false,
+   "r": false
+  },
+  "PRSC101": {
+   "f": false,
+   "r": false
+  },
+  "PRSC103": {
+   "f": false,
+   "r": false
+  },
+  "PASA111": {
+   "f": false,
+   "r": false
+  },
+  "PUSC510": {
+   "f": false,
+   "r": true
+  },
+  "PJSD108": {
+   "f": false,
+   "r": false
+  },
+  "PISD506": {
+   "f": false,
+   "r": false
+  },
+  "PXSB010": {
+   "f": false,
+   "r": false
+  },
+  "PXSB002": {
+   "f": false,
+   "r": false
+  },
+  "PZSC108": {
+   "f": false,
+   "r": false
+  },
+  "PGSB597": {
+   "f": false,
+   "r": false
+  },
+  "PFSS710": {
+   "f": false,
+   "r": false
+  },
+  "PASB710": {
+   "f": true,
+   "r": false
+  },
+  "PRSA990": {
+   "f": false,
+   "r": false
+  },
+  "PGSB930": {
+   "f": false,
+   "r": false
+  },
+  "PFSD504": {
+   "f": false,
+   "r": false
+  },
+  "PASD008": {
+   "f": false,
+   "r": false
+  },
+  "PGSC528": {
+   "f": false,
+   "r": false
+  },
+  "PBSD109": {
+   "f": false,
+   "r": false
+  },
+  "PASC519": {
+   "f": false,
+   "r": true
+  },
+  "PBSB109": {
+   "f": false,
+   "r": false
+  },
+  "PZSB707": {
+   "f": false,
+   "r": false
+  },
+  "PASB705": {
+   "f": false,
+   "r": false
+  },
+  "PXSX815": {
+   "f": false,
+   "r": false
+  },
+  "PXSC057": {
+   "f": false,
+   "r": false
+  },
+  "PRSC558": {
+   "f": false,
+   "r": false
+  },
+  "PISC519": {
+   "f": false,
+   "r": false
+  },
+  "PWSD107": {
+   "f": false,
+   "r": false
+  },
+  "PZSD109": {
+   "f": false,
+   "r": true
+  },
+  "PBSC518": {
+   "f": false,
+   "r": true
+  },
+  "PJSB008": {
+   "f": false,
+   "r": false
+  },
+  "PHSC018": {
+   "f": false,
+   "r": false
+  },
+  "PJSC759": {
+   "f": false,
+   "r": false
+  },
+  "PASB990": {
+   "f": false,
+   "r": false
+  },
+  "PISB990": {
+   "f": false,
+   "r": false
+  },
+  "PWSB707": {
+   "f": false,
+   "r": false
+  },
+  "PGSA108": {
+   "f": false,
+   "r": false
+  },
+  "PRSC520": {
+   "f": false,
+   "r": true
+  },
+  "PXSD012": {
+   "f": false,
+   "r": false
+  },
+  "PJSB529": {
+   "f": false,
+   "r": false
+  },
+  "PFSC105": {
+   "f": false,
+   "r": false
+  },
+  "PJSA507": {
+   "f": false,
+   "r": false
+  },
+  "PZSD510": {
+   "f": false,
+   "r": false
+  },
+  "PFSD210": {
+   "f": false,
+   "r": false
+  },
+  "PJSB878": {
+   "f": false,
+   "r": false
+  },
+  "PXSB006": {
+   "f": false,
+   "r": false
+  },
+  "PJSB508": {
+   "f": false,
+   "r": false
+  },
+  "PGSB828": {
+   "f": false,
+   "r": false
+  },
+  "PGSB509": {
+   "f": false,
+   "r": false
+  },
+  "PBSC538": {
+   "f": false,
+   "r": false
+  },
+  "PWSB718": {
+   "f": false,
+   "r": true
+  }
+ }
+}

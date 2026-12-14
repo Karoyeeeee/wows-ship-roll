@@ -1,0 +1,9 @@
+auto_update.log
+auto_update.log.1
+.auto_update.lock
+.auto_update_watch.lock
+auto_update.stop
+__pycache__/
+*.pyc
+_site/
+随机抽船小工具.html

@@ -1,0 +1,6 @@
+{
+  "enabled": true,
+  "checkIntervalSeconds": 1800,
+  "shipRefreshHours": 24,
+  "backgroundEnabled": true
+}

@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="战舰世界直营服/国服组队抽船：按等级、舰种、F 技能、雷达筛选，可读取玩家账号港口；带官方稀有度、CS 开箱式抽取动画和主播模式（随机配件、21 点舰长加点）。">
+  <meta name="theme-color" content="#071120">
+  <meta name="author" content="蠢蠢欲动的太阳1">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1a2d'/%3E%3Cg fill='none' stroke='%23f3ca6c' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='32' cy='15' r='5'/%3E%3Cpath d='M32 20v34M21 28h22M13 40c3 9 10 13 19 13s16-4 19-13M13 40l-2 8M13 40l8 3M55 40l2 8M55 40l-8 3'/%3E%3C/g%3E%3C/svg%3E">
+  <title>战舰世界 · 组队抽船</title>
+  <style>/*__STYLE__*/</style>
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-aura" aria-hidden="true"></div>
+
+  <main class="shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-seal" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="24" cy="9" r="4"/>
+            <path d="M24 13v27"/>
+            <path d="M15 21h18"/>
+            <path d="M9 31c2.5 7.5 8.5 11 15 11s12.5-3.5 15-11"/>
+            <path d="M9 31l-1.5 6.5M9 31l6 2.5"/>
+            <path d="M39 31l1.5 6.5M39 31l-6 2.5"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <h1>战舰世界 · 组队抽船</h1>
+          <p>RANDOM SHIP PICKER</p>
+        </div>
+      </div>
+      <div class="db-badge">
+        <span class="signal" aria-hidden="true"></span>
+        <span><span id="dbBadgeLabel">直营服库</span> <b id="dbBadgeCount">974</b></span>
+      </div>
+    </header>
+
+    <section class="account-panel" id="accountPanel" aria-labelledby="accountTitle" title="读取直营服或国服账号的港口战舰；读取后只会抽该账号在对应服务器船池里拥有的船">
+      <div class="account-heading">
+        <span class="account-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 20h18M5 20V9l7-4 7 4v11"/>
+            <path d="M9 20v-5h6v5M9 11h6"/>
+          </svg>
+        </span>
+        <div>
+          <p class="account-kicker">PLAYER HANGAR</p>
+          <h2 id="accountTitle">玩家船池</h2>
+        </div>
+      </div>
+
+      <form class="account-form" id="accountForm" autocomplete="off">
+        <select class="account-select" id="accountServer" aria-label="账号服务器（直营服 / 国服）" title="账号服务器；同时决定当前使用的船池（直营服 / 国服）">
+          <option value="asia">亚服</option>
+          <option value="eu">欧服</option>
+          <option value="na">美服</option>
+          <option value="cn">国服</option>
+        </select>
+        <input class="account-input" id="accountName" type="text" maxlength="50" placeholder="输入游戏昵称" aria-label="游戏昵称" spellcheck="false">
+        <button class="account-submit" id="accountSubmit" type="submit">读取账号</button>
+        <button class="account-clear" id="accountClear" type="button" aria-label="清除账号并恢复全船池" hidden>清除</button>
+      </form>
+
+      <div class="account-status-row">
+        <div class="account-status" id="accountStatus" role="status" aria-live="polite">
+          未读取账号 · 当前使用直营服全船池
+        </div>
+        <button class="account-cache" id="accountCache" type="button" title="使用上次成功读取的本地港口缓存" aria-label="使用上次成功读取的本地港口缓存" hidden>用缓存</button>
+      </div>
+      <div class="account-candidates" id="accountCandidates" role="group" aria-label="账号候选" hidden></div>
+    </section>
+
+    <div class="layout">
+      <aside class="filters" id="filters" aria-label="筛选条件">
+        <div class="panel-top">
+          <div>
+            <p class="panel-kicker">FILTERS</p>
+            <h2>筛选条件</h2>
+          </div>
+          <button class="text-btn" id="resetBtn" type="button">重置</button>
+        </div>
+
+        <section class="filter-group" aria-labelledby="levelTitle">
+          <div class="group-head">
+            <h3 id="levelTitle">等级</h3>
+            <div class="group-tools">
+              <span class="group-hint" id="levelSel">11/11</span>
+              <button class="mini-btn" type="button" data-levels="all">全选</button>
+              <button class="mini-btn" type="button" data-levels="none">清空</button>
+            </div>
+          </div>
+          <div class="level-grid" id="levelGrid" role="group" aria-label="等级筛选"></div>
+        </section>
+
+        <section class="filter-group" aria-labelledby="typeTitle">
+          <div class="group-head">
+            <h3 id="typeTitle">舰种</h3>
+            <div class="group-tools">
+              <span class="group-hint" id="typeSel">5/5</span>
+              <button class="mini-btn" type="button" data-types="all">全选</button>
+              <button class="mini-btn" type="button" data-types="none">清空</button>
+            </div>
+          </div>
+          <div class="type-grid" id="typeGrid" role="group" aria-label="舰种筛选"></div>
+        </section>
+
+        <section class="filter-group" aria-labelledby="attrTitle">
+          <div class="group-head">
+            <h3 id="attrTitle">特殊能力</h3>
+            <span class="group-hint">不限 / 有 / 无</span>
+          </div>
+
+          <div class="attr-row">
+            <div class="attr-label">
+              <span class="attr-key">F</span>
+              <div>
+                <strong>F 技能</strong>
+                <small>作战指令 / 替代射击</small>
+              </div>
+            </div>
+            <div class="segmented" data-attr="f" role="radiogroup" aria-label="F 技能筛选">
+              <label><input type="radio" name="fFilter" value="any" checked><span>不限</span></label>
+              <label><input type="radio" name="fFilter" value="yes"><span>有</span></label>
+              <label><input type="radio" name="fFilter" value="no"><span>无</span></label>
+            </div>
+          </div>
+
+          <div class="attr-row">
+            <div class="attr-label">
+              <span class="attr-key radar">R</span>
+              <div>
+                <strong>雷达</strong>
+                <small>监视雷达消耗品</small>
+              </div>
+            </div>
+            <div class="segmented" data-attr="radar" role="radiogroup" aria-label="雷达筛选">
+              <label><input type="radio" name="radarFilter" value="any" checked><span>不限</span></label>
+              <label><input type="radio" name="radarFilter" value="yes"><span>有</span></label>
+              <label><input type="radio" name="radarFilter" value="no"><span>无</span></label>
+            </div>
+          </div>
+        </section>
+
+        <section class="streamer-panel" id="streamerPanel" aria-labelledby="streamerTitle">
+          <div class="streamer-head">
+            <div>
+              <p class="streamer-kicker">STREAMER MODE</p>
+              <h3 id="streamerTitle">主播模式</h3>
+            </div>
+            <label class="streamer-switch" title="开启主播模式">
+              <input type="checkbox" id="streamerMode" aria-label="开启主播模式">
+              <span class="streamer-switch-track" aria-hidden="true"><span class="streamer-switch-thumb"></span></span>
+            </label>
+          </div>
+          <div class="streamer-options" id="streamerOptions">
+            <label class="streamer-option">
+              <input type="checkbox" id="streamerUpgrades" disabled>
+              <span class="streamer-option-mark" aria-hidden="true"></span>
+              <span class="streamer-option-text">随机配件</span>
+            </label>
+            <label class="streamer-option">
+              <input type="checkbox" id="streamerSkills" disabled>
+              <span class="streamer-option-mark" aria-hidden="true"></span>
+              <span class="streamer-option-text">随机舰长加点</span>
+            </label>
+          </div>
+          <p class="streamer-hint">抽船后再逐个揭晓；舰长加点尽量用满 21 点。稀有度不改变抽取概率。</p>
+        </section>
+
+        <div class="pool-box">
+          <div class="pool-main">
+            <span>当前船池</span>
+            <strong class="pool-count" id="poolCount">974</strong>
+            <span>艘</span>
+          </div>
+          <div class="pool-track" aria-hidden="true"><span class="pool-fill" id="poolFill"></span></div>
+          <p class="pool-sub" id="poolSub">总库 974 艘 · 等级 1–11</p>
+        </div>
+      </aside>
+
+      <section class="stage" aria-label="抽取区">
+        <div class="result-card" id="resultCard">
+          <div class="corner tl" aria-hidden="true"></div>
+          <div class="corner tr" aria-hidden="true"></div>
+          <div class="corner bl" aria-hidden="true"></div>
+          <div class="corner br" aria-hidden="true"></div>
+
+          <div class="empty-state" id="emptyState">
+            <div class="empty-emblem" aria-hidden="true">
+              <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="32" cy="32" r="8"/>
+                <circle cx="32" cy="32" r="20"/>
+                <path d="M32 4v8M32 52v8M4 32h8M52 32h8M12.2 12.2l5.6 5.6M46.2 46.2l5.6 5.6M51.8 12.2l-5.6 5.6M17.8 46.2l-5.6 5.6"/>
+              </svg>
+            </div>
+            <h2>下一艘，会是谁？</h2>
+            <p>选好等级、舰种和特殊能力，<br>按下「抽一艘」随机抽取。</p>
+          </div>
+
+          <div class="rolling-state reel-state" id="rollingState" hidden>
+            <div class="reel-head">
+              <p class="rolling-kicker">CASE OPENING</p>
+              <div class="reel-title" id="reelTitle">补给箱开启中</div>
+              <div class="reel-sub" id="reelSub">正在抽取…</div>
+            </div>
+            <div class="reel-viewport" id="reelViewport">
+              <div class="reel-track" id="reelTrack" aria-hidden="true"></div>
+              <div class="reel-fade reel-fade-left" aria-hidden="true"></div>
+              <div class="reel-fade reel-fade-right" aria-hidden="true"></div>
+              <div class="reel-marker" aria-hidden="true"><span></span></div>
+            </div>
+            <p class="reel-hint">稀有度只做展示，不影响抽取概率。</p>
+          </div>
+
+          <div class="ship-view" id="shipView" hidden>
+            <div class="ship-main">
+              <div class="ship-visual">
+                <div class="tier-watermark" id="tierWatermark" aria-hidden="true">X</div>
+                <div class="tier-pill" aria-label="等级">
+                  <span id="tierRoman">X</span>
+                  <span class="tier-divider" aria-hidden="true"></span>
+                  <span id="tierNum">10 级</span>
+                </div>
+                <img class="ship-img" id="shipImg" alt="" decoding="async" draggable="false">
+                <div class="img-fallback" id="imgFallback" hidden>
+                  <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="24" cy="9" r="4"/>
+                    <path d="M24 13v27M15 21h18"/>
+                    <path d="M9 31c2.5 7.5 8.5 11 15 11s12.5-3.5 15-11"/>
+                    <path d="M9 31l-1.5 6.5M9 31l6 2.5M39 31l1.5 6.5M39 31l-6 2.5"/>
+                  </svg>
+                  <span>图像暂不可用</span>
+                </div>
+              </div>
+              <div class="ship-details">
+                <h2 class="ship-name-cn" id="shipCn">—</h2>
+                <p class="ship-name-en" id="shipEn">—</p>
+                <div class="meta-chips">
+                  <span class="meta-chip rarity" id="shipRarity">稀有度 <b id="shipRarityText">—</b></span>
+                  <span class="meta-chip" id="shipType">—</span>
+                  <span class="meta-chip" id="shipNation">—</span>
+                  <span class="meta-chip level" id="shipLevel">—</span>
+                </div>
+                <div class="ability-line">
+                  <span class="ability-chip f" id="shipF" title="F 键技能：作战指令 / 替代射击模式"><i>F</i><b id="shipFText">—</b></span>
+                  <span class="ability-chip radar" id="shipRadar" title="监视雷达消耗品"><i>R</i><b id="shipRadarText">—</b></span>
+                </div>
+              </div>
+            </div>
+
+            <div class="build-board" id="buildBoard" hidden>
+              <section class="build-section" id="upgradeSection" hidden>
+                <div class="build-head">
+                  <div>
+                    <p class="build-kicker">UPGRADES</p>
+                    <h4>随机配件</h4>
+                  </div>
+                  <span class="build-summary" id="upgradeSummary"></span>
+                </div>
+                <div class="build-list upgrade-list" id="upgradeGrid" role="list"></div>
+              </section>
+              <section class="build-section" id="skillSection" hidden>
+                <div class="build-head">
+                  <div>
+                    <p class="build-kicker">CAPTAIN SKILLS</p>
+                    <h4>随机舰长加点</h4>
+                  </div>
+                  <span class="build-summary" id="skillSummary">0 / 21</span>
+                </div>
+                <div class="build-list skill-list" id="skillGrid" role="list"></div>
+              </section>
+            </div>
+          </div>
+        </div>
+
+        <button class="draw-btn" id="drawBtn" type="button">
+          <span class="draw-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+              <circle cx="12" cy="12" r="3.2"/>
+              <circle cx="12" cy="12" r="7.2"/>
+              <path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M18.7 5.3l-2.1 2.1M7.4 16.6l-2.1 2.1"/>
+            </svg>
+          </span>
+          <span class="draw-text">
+            <strong class="draw-title" id="drawTitle">抽一艘</strong>
+            <small class="draw-sub" id="drawSub">当前候选 974 艘</small>
+          </span>
+        </button>
+        <p class="draw-note" id="drawNote">每次抽取相互独立，可重复抽到同一艘。稀有度只做展示，不影响概率。</p>
+      </section>
+    </div>
+
+    <footer class="footer">
+      <span>舰船数据：Yuyuko 开放接口 v3 · <span id="poolSource">直营服（亚/欧/美）</span> · <span id="dataDate">—</span></span>
+      <span>稀有度 / 配件 / 技能：<a class="footer-link" href="https://iwarship.net/wowsdb/index" target="_blank" rel="noopener noreferrer">浩舰 iWarship</a> <span id="iwarshipVersion">—</span>（稀有度不改变概率）</span>
+      <span>F / 雷达：浩舰 iWarship（国服池共用）</span>
+      <a class="footer-credit" href="https://space.bilibili.com/6177822?spm_id_from=333.1007.0.0" target="_blank" rel="noopener noreferrer" title="打开作者的 B 站个人空间">来自B站：蠢蠢欲动的太阳1</a>
+    </footer>
+  </main>
+
+  <div class="sr-only" id="liveRegion" aria-live="polite"></div>
+
+  <script id="ship-data" type="application/json">/*__SHIPS_JSON__*/</script>
+  <script>/*__CORE_JS__*/</script>
+  <script>/*__APP_JS__*/</script>
+</body>
+</html>
