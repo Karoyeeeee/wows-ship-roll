@@ -42,6 +42,7 @@ CS 开箱式抽取动画（约 6 秒）：
 ## 云端自动更新（GitHub Pages）
 
 - 把本 `抽船` 文件夹的内容作为 GitHub 仓库根目录，开启 GitHub Pages（Build and deployment → Source 选 **GitHub Actions**）。公开仓库可以使用免费 Pages 和 Actions。
+- 仓库 Settings → Actions → General → Workflow permissions 需要允许 **Read and write permissions**，否则工作流无法把更新后的船池提交回仓库；当前仓库已设置。
 - 工作流在 `.github/workflows/update-pages.yml`。它每天 UTC 19:23（北京时间次日 03:23）自动运行，也可以在 GitHub Actions 页面手动 Run workflow；push 到 `main` 时会运行一次。
 - 工作流步骤：
   1. 运行 `python src/auto_update.py --once --force-ships`；
