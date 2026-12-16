@@ -50,6 +50,18 @@
   const TYPE_ORDER = ["Destroyer", "Cruiser", "Battleship", "AirCarrier", "Submarine"].filter(
     (type) => ALL_SHIPS.some((ship) => ship.type === type),
   );
+  const CATEGORY_ORDER = Array.isArray(META.categoryOrder) && META.categoryOrder.length
+    ? META.categoryOrder.filter((category) => typeof category === "string")
+    : ["silver", "gold", "special"];
+  const CATEGORY_LABELS = Object.assign(
+    {
+      silver: "银币船",
+      gold: "金币船",
+      special: "特种船",
+    },
+    META.categoryLabels || {},
+  );
+  const CATEGORY_NOTES = META.categoryNotes || {};
   const NATION_CN = {
     USA: "美国",
     Japan: "日本",
@@ -85,6 +97,12 @@
   const DIRECT_SERVERS = ["asia", "eu", "na"];
   const CN_SERVERS = ["cn"];
   const SUPPORTED_SERVERS = [...DIRECT_SERVERS, ...CN_SERVERS];
+  const OAUTH_HOST_BY_SERVER = {
+    asia: "asia.wargaming.net",
+    eu: "eu.wargaming.net",
+    na: "na.wargaming.net",
+  };
+  const ACCOUNT_ID_PATTERN = /^\d{4,}$/;
   const POOL_LABELS = { direct: "直营服", cn: "国服" };
   const POOL_SOURCE_LABELS = { direct: "直营服（亚/欧/美）", cn: "国服" };
 
@@ -112,8 +130,10 @@
     resetBtn: $("resetBtn"),
     levelGrid: $("levelGrid"),
     typeGrid: $("typeGrid"),
+    categoryGrid: $("categoryGrid"),
     levelSel: $("levelSel"),
     typeSel: $("typeSel"),
+    categorySel: $("categorySel"),
     poolCount: $("poolCount"),
     poolFill: $("poolFill"),
     poolSub: $("poolSub"),
@@ -144,6 +164,7 @@
     shipLevel: $("shipLevel"),
     shipRarity: $("shipRarity"),
     shipRarityText: $("shipRarityText"),
+    shipCategory: $("shipCategory"),
     shipF: $("shipF"),
     shipFText: $("shipFText"),
     shipRadar: $("shipRadar"),
@@ -168,6 +189,7 @@
     accountName: $("accountName"),
     accountSubmit: $("accountSubmit"),
     accountCache: $("accountCache"),
+    accountSync: $("accountSync"),
     accountClear: $("accountClear"),
     accountStatus: $("accountStatus"),
     accountCandidates: $("accountCandidates"),
@@ -196,6 +218,30 @@
     return RARITY_CLASSES[rarityKey(rarity)];
   }
 
+  function categoryLabel(category) {
+    return CATEGORY_LABELS[category] || category || "未分类";
+  }
+
+  function applyShipCategory(ship) {
+    if (!els.shipCategory) return;
+    const category = ship && ship.category;
+    const known = Boolean(category && CATEGORY_LABELS[category]);
+    els.shipCategory.className = `meta-chip category${
+      known ? ` category-${category}` : ""
+    }`;
+    els.shipCategory.textContent = known ? categoryLabel(category) : "未分类";
+    els.shipCategory.title = known
+      ? CATEGORY_NOTES[category] || categoryLabel(category)
+      : "舰船类型数据缺失";
+  }
+
+  function clearShipCategory() {
+    if (!els.shipCategory) return;
+    els.shipCategory.className = "meta-chip category";
+    els.shipCategory.textContent = "—";
+    els.shipCategory.title = "舰船类型";
+  }
+
   function applyRarityClass(element, rarity, baseClasses) {
     const keys = ["Common", "Uncommon", "Rare", "Epic", "Legendary"];
     element.classList.remove(...keys.map((key) => RARITY_CLASSES[key]));
@@ -211,6 +257,8 @@
   let accountAbort = null;
   let accountSeq = 0;
   let portCacheCandidate = null;
+  let oauthLink = { server: "", url: "" };
+  let oauthSeq = 0;
 
   function regionName(type) {
     return (TYPE_INFO[type] && TYPE_INFO[type].cn) || type || "未知舰种";
@@ -245,6 +293,17 @@
     }).join("");
   }
 
+  function renderCategories() {
+    els.categoryGrid.innerHTML = CATEGORY_ORDER.map((category) => {
+      const label = categoryLabel(category);
+      return `
+        <label class="category-chip" data-category="${category}" title="${label}">
+          <input type="checkbox" data-category="${category}" checked>
+          <span class="chip-face"><span class="cat-mark" aria-hidden="true"></span>${label}</span>
+        </label>`;
+    }).join("");
+  }
+
   function readFilters() {
     const levels = Array.from(els.levelGrid.querySelectorAll('input[type="checkbox"]:checked')).map(
       (input) => Number(input.dataset.level),
@@ -252,12 +311,16 @@
     const types = Array.from(els.typeGrid.querySelectorAll('input[type="checkbox"]:checked')).map(
       (input) => input.dataset.type,
     );
+    const categories = Array.from(
+      els.categoryGrid.querySelectorAll('input[type="checkbox"]:checked'),
+    ).map((input) => input.dataset.category);
     const fInput = els.filters.querySelector('input[name="fFilter"]:checked');
     const radarInput = els.filters.querySelector('input[name="radarFilter"]:checked');
 
     return {
       levels,
       types,
+      categories,
       f: fInput ? fInput.value : "any",
       radar: radarInput ? radarInput.value : "any",
     };
@@ -294,6 +357,12 @@
     els.typeGrid.querySelectorAll("input[data-type]").forEach((input) => {
       input.checked = typeSet.has(input.dataset.type);
     });
+    if (Array.isArray(saved.categories)) {
+      const categorySet = new Set(saved.categories.map(String));
+      els.categoryGrid.querySelectorAll("input[data-category]").forEach((input) => {
+        input.checked = categorySet.has(input.dataset.category);
+      });
+    }
     chooseRadio("fFilter", ["any", "yes", "no"].includes(saved.f) ? saved.f : "any");
     chooseRadio("radarFilter", ["any", "yes", "no"].includes(saved.radar) ? saved.radar : "any");
   }
@@ -301,7 +370,7 @@
   function resetFilters() {
     // 只重置筛选条件的复选框，不要把主播模式的选项也一并勾上。
     els.filters
-      .querySelectorAll('input[data-level], input[data-type]')
+      .querySelectorAll('input[data-level], input[data-type], input[data-category]')
       .forEach((input) => {
         input.checked = true;
       });
@@ -584,6 +653,7 @@
       ownedIds,
       ownedIndices,
       poolCount: matched.length,
+      unpooledCount: Math.max(0, entry.portCount - matched.length),
       fromCache: true,
       fetchedAt: entry.savedAt,
     };
@@ -777,33 +847,87 @@
     });
   }
 
-  async function searchAccounts(server, playerName, signal) {
-    const endpoint = `/public/wows/account/search/${encodeURIComponent(server)}/user`;
-    const requestSearch = (one, limit) =>
-      requestAcrossBases(API_BASE_URLS, endpoint, {
-        method: "POST",
-        body: { userName: playerName, one, limit },
-        signal,
-        timeoutMs: 30000,
-        validate: (payload) => payload && (payload.code === 200 || payload.code === 404),
-      });
-
-    const exact = await requestSearch(true, 10);
-    if (exact.code !== 200 && exact.code !== 404) {
-      throw new Error(exact.message || `搜索账号失败（code=${exact.code}）`);
+  async function refreshOAuthLink(server) {
+    const seq = ++oauthSeq;
+    if (!DIRECT_SERVERS.includes(server)) {
+      oauthLink = { server: "", url: "" };
+      updateAccountControls();
+      return;
     }
 
-    const exactList =
-      exact.code === 200 && Array.isArray(exact.data) ? exact.data.filter(Boolean) : [];
-    if (exactList.length) return { exact: exactList, fuzzy: [] };
+    try {
+      const payload = await requestAcrossBases(
+        API_BASE_URLS,
+        `/public/wows/oauth/wows/${encodeURIComponent(server)}`,
+        {
+          timeoutMs: 20000,
+          validate: (candidate) =>
+            candidate && candidate.code === 200 && typeof candidate.data === "string",
+        },
+      );
+      if (seq !== oauthSeq) return;
+      const url = String(payload.data || "");
+      const parsed = new URL(url);
+      const expectedHost = OAUTH_HOST_BY_SERVER[server];
+      if (
+        parsed.protocol !== "https:" ||
+        parsed.hostname !== expectedHost ||
+        !parsed.pathname.startsWith("/id/openid/")
+      ) {
+        throw new Error("授权地址异常");
+      }
+      oauthLink = { server, url };
+    } catch (error) {
+      if (seq !== oauthSeq) return;
+      oauthLink = { server: "", url: "" };
+    }
+    updateAccountControls();
+  }
 
-    const fuzzy = await requestSearch(false, 8);
-    if (fuzzy.code === 404) return { exact: [], fuzzy: [] };
-    if (fuzzy.code !== 200) throw new Error(fuzzy.message || `搜索账号失败（code=${fuzzy.code}）`);
+  async function searchAccountNames(server, playerName, one, limit, signal) {
+    const endpoint = `/public/wows/account/search/${encodeURIComponent(server)}/user`;
+    const payload = await requestAcrossBases(API_BASE_URLS, endpoint, {
+      method: "POST",
+      body: { userName: playerName, one, limit },
+      signal,
+      timeoutMs: 30000,
+      validate: (candidate) =>
+        candidate && (candidate.code === 200 || candidate.code === 404),
+    });
+    if (payload.code === 404) return [];
+    if (payload.code !== 200) {
+      throw new Error(payload.message || `搜索账号失败（code=${payload.code}）`);
+    }
+    return Array.isArray(payload.data) ? payload.data.filter(Boolean) : [];
+  }
 
+  async function lookupAccountById(serverHint, accountId, signal) {
+    const path = `/public/wows/account/info/${encodeURIComponent(serverHint)}/user?accountId=${encodeURIComponent(accountId)}`;
+    let payload;
+    try {
+      payload = await requestAcrossBases(API_BASE_URLS, path, {
+        signal,
+        timeoutMs: 30000,
+        validate: (candidate) =>
+          candidate && (candidate.code === 200 || candidate.code === 404),
+      });
+    } catch (error) {
+      const message = String((error && error.message) || "");
+      if (/超时|timed out|timeout|无法连接|Failed to fetch|NetworkError/i.test(message)) {
+        throw error;
+      }
+      return null;
+    }
+    if (payload.code !== 200 || !payload.data) return null;
+
+    const data = payload.data;
+    const server = String(data.server || "");
+    const userName = String(data.userName || "").trim();
+    if (!SUPPORTED_SERVERS.includes(server) || !userName) return null;
     return {
-      exact: [],
-      fuzzy: Array.isArray(fuzzy.data) ? fuzzy.data.filter(Boolean) : [],
+      server,
+      accountId: String(data.accountId || accountId),
+      userName,
     };
   }
 
@@ -841,6 +965,7 @@
       ownedIds,
       ownedIndices,
       poolCount: matched.length,
+      unpooledCount: Math.max(0, portShips.length - matched.length),
       fromCache: false,
     };
   }
@@ -855,7 +980,11 @@
       currentPoolKey !== poolKeyForServer(nextAccount.server)
         ? `· 当前船池：${getPoolLabel(currentPoolKey)} ·`
         : "·";
-    return `${prefix}${nextAccount.userName}（${SERVER_LABEL[nextAccount.server]}）${poolNote} 港口 ${nextAccount.portCount} 艘 · 本池可用 ${nextAccount.poolCount} 艘${suffix}`;
+    const unpooledNote =
+      nextAccount.unpooledCount > 0
+        ? `（另有 ${nextAccount.unpooledCount} 艘未入池）`
+        : "";
+    return `${prefix}${nextAccount.userName}（${SERVER_LABEL[nextAccount.server]}，ID ${nextAccount.accountId}）${poolNote} 港口 ${nextAccount.portCount} 艘 · 本池可用 ${nextAccount.poolCount} 艘${unpooledNote}${suffix}`;
   }
 
   function accountLoadedStatusTone(nextAccount) {
@@ -886,6 +1015,7 @@
     els.accountServer.value = server;
     els.accountName.value = nextAccount.userName;
     saveSelectedServer();
+    refreshOAuthLink(server);
     saveAccountToStorage(nextAccount);
     clearResult();
 
@@ -904,6 +1034,18 @@
     return message || "未知错误";
   }
 
+  function attemptMatchesLoadedAccount(attempt, loaded) {
+    if (!attempt || !loaded) return false;
+    if (attempt.server && attempt.server !== loaded.server) return false;
+    if (attempt.accountId) {
+      return String(attempt.accountId) === String(loaded.accountId);
+    }
+    if (attempt.userName) {
+      return String(attempt.userName).toLowerCase() === String(loaded.userName).toLowerCase();
+    }
+    return false;
+  }
+
   function failAccountFlow(flow, error) {
     if (flow.seq !== accountSeq) return;
     accountBusy = false;
@@ -912,7 +1054,15 @@
     portCacheCandidate = getPortCacheForAttempt(flow.attempt);
 
     let text = `读取失败：${message}`;
-    if (account) text += ` · 仍使用 ${account.userName} 的船池`;
+    if (account) {
+      if (attemptMatchesLoadedAccount(flow.attempt, account)) {
+        text += ` · 仍使用 ${account.userName} 的船池`;
+      } else {
+        const previousName = account.userName;
+        account = null;
+        text += ` · 已停用之前读取的 ${previousName} 船池`;
+      }
+    }
     if (portCacheCandidate) {
       text += ` · 可用上次缓存（${cacheAgeText(portCacheCandidate.savedAt)}）`;
     }
@@ -927,41 +1077,80 @@
     accountBusy = true;
     clearCandidates();
     els.accountName.value = playerName;
-    setAccountStatus("正在搜索账号…", "loading");
+    const isAccountId = ACCOUNT_ID_PATTERN.test(playerName);
+    setAccountStatus(isAccountId ? "正在查找账号 ID…" : "正在搜索账号…", "loading");
     syncUI({ save: false });
     noteSlowFlow(flow);
 
     try {
-      const result = await searchAccounts(server, playerName, flow.signal);
-      if (flow.seq !== accountSeq) return;
-
-      if (!result.exact.length && !result.fuzzy.length) {
-        throw new Error(`未找到「${playerName}」，请检查服务器和昵称`);
+      if (isAccountId) {
+        const resolved = await lookupAccountById(server, playerName, flow.signal);
+        if (flow.seq !== accountSeq) return;
+        if (!resolved) {
+          throw new Error(`未找到账号 ID「${playerName}」，请检查 ID 是否正确`);
+        }
+        flow.attempt = {
+          server: resolved.server,
+          accountId: resolved.accountId,
+          userName: resolved.userName,
+        };
+        await loadAccountPortFlow(
+          resolved.server,
+          { accountId: resolved.accountId, userName: resolved.userName },
+          flow.seq,
+          flow.signal,
+        );
+        return;
       }
 
-      if (result.exact.length === 1) {
+      const exactList = await searchAccountNames(
+        server,
+        playerName,
+        true,
+        10,
+        flow.signal,
+      );
+      if (flow.seq !== accountSeq) return;
+
+      if (exactList.length === 1) {
         flow.attempt = {
           server,
-          accountId: String(result.exact[0].accountId),
-          userName: String(result.exact[0].userName || result.exact[0].accountId),
+          accountId: String(exactList[0].accountId),
+          userName: String(exactList[0].userName || exactList[0].accountId),
         };
-        await loadAccountPortFlow(server, result.exact[0], flow.seq, flow.signal);
+        await loadAccountPortFlow(server, exactList[0], flow.seq, flow.signal);
         return;
+      }
+
+      if (exactList.length > 1) {
+        accountBusy = false;
+        accountAbort = null;
+        showCandidates(exactList, server, "找到多个同名账号，请选择：");
+        setAccountStatus("找到多个同名账号，请选择", "info");
+        syncUI({ save: false });
+        return;
+      }
+
+      const fuzzyList = await searchAccountNames(
+        server,
+        playerName,
+        false,
+        8,
+        flow.signal,
+      );
+      if (flow.seq !== accountSeq) return;
+      if (!fuzzyList.length) {
+        throw new Error(`未找到「${playerName}」，请检查服务器和昵称，或改用账号 ID`);
       }
 
       accountBusy = false;
       accountAbort = null;
       showCandidates(
-        result.exact.length ? result.exact : result.fuzzy,
+        fuzzyList,
         server,
-        result.exact.length
-          ? "找到多个同名账号，请选择："
-          : "未找到完全匹配，请选择相近账号并确认：",
+        "未找到完全匹配，请选择相近账号并确认：",
       );
-      setAccountStatus(
-        result.exact.length ? "找到多个同名账号，请选择" : "未找到完全匹配，请选择相近账号",
-        "info",
-      );
+      setAccountStatus("未找到完全匹配，请选择相近账号", "info");
       syncUI({ save: false });
     } catch (error) {
       failAccountFlow(flow, error);
@@ -1101,6 +1290,7 @@
   function handleAccountServerChange() {
     if (rolling) return;
     saveSelectedServer();
+    refreshOAuthLink(getSelectedServer());
     clearResult();
 
     if (!accountMode) {
@@ -1138,6 +1328,16 @@
       : "使用上次成功读取的本地港口缓存";
     els.accountClear.hidden = !accountMode;
     els.accountClear.disabled = rolling;
+    if (els.accountSync) {
+      const direct = DIRECT_SERVERS.includes(getSelectedServer());
+      const ready = Boolean(direct && oauthLink.url && oauthLink.server === getSelectedServer());
+      els.accountSync.hidden = !ready;
+      els.accountSync.classList.toggle("is-disabled", locked || !ready);
+      els.accountSync.setAttribute("aria-disabled", String(locked || !ready));
+      els.accountSync.tabIndex = ready && !locked ? 0 : -1;
+      if (ready) els.accountSync.href = oauthLink.url;
+      else els.accountSync.removeAttribute("href");
+    }
     els.accountCandidates.querySelectorAll("button").forEach((button) => {
       button.disabled = locked;
     });
@@ -1151,6 +1351,7 @@
     els.emptyState.hidden = false;
     resetBuildBoard();
     clearShipRarity();
+    clearShipCategory();
     els.reelTrack.replaceChildren();
     els.shipImg.hidden = true;
     els.shipImg.classList.remove("is-loaded");
@@ -1177,6 +1378,7 @@
 
     els.levelSel.textContent = `${state.levels.length}/${LEVELS.length}`;
     els.typeSel.textContent = `${state.types.length}/${TYPE_ORDER.length}`;
+    els.categorySel.textContent = `${state.categories.length}/${CATEGORY_ORDER.length}`;
     els.poolCount.textContent = String(lastPool.length);
     els.poolCount.classList.toggle("is-zero", !hasPool);
     els.poolFill.style.width = `${(lastPool.length / (baseCount || activeShips.length)) * 100}%`;
@@ -1225,8 +1427,10 @@
         disabled = true;
         sub = "没有符合条件的战舰";
         note =
-          state.levels.length === 0 || state.types.length === 0
-            ? "请至少选择一个等级和一个舰种。"
+          state.levels.length === 0 ||
+          state.types.length === 0 ||
+          state.categories.length === 0
+            ? "请至少选择一个等级、舰种和船池类型。"
             : "当前筛选下没有可选战舰，请放宽条件。";
       } else {
         disabled = false;
@@ -1705,6 +1909,7 @@
     els.shipView.hidden = false;
 
     applyShipRarity(ship);
+    applyShipCategory(ship);
     els.shipCn.textContent = ship.cn;
     els.shipEn.textContent = ship.en;
     els.shipType.textContent = regionName(ship.type);
@@ -1728,6 +1933,7 @@
     ].join("，");
     const pieces = [
       `抽取结果：${ship.cn}`,
+      categoryLabel(ship.category),
       `稀有度${rarityLabel(ship.rarity)}`,
       `${ship.level} 级${regionName(ship.type)}`,
       nationName(ship.nation),
@@ -1819,7 +2025,9 @@
 
   function onFilterClick(event) {
     if (rolling) return;
-    const quick = event.target.closest("button[data-levels], button[data-types]");
+    const quick = event.target.closest(
+      "button[data-levels], button[data-types], button[data-categories]",
+    );
     if (!quick) return;
 
     if (quick.dataset.levels) {
@@ -1836,6 +2044,13 @@
       });
     }
 
+    if (quick.dataset.categories) {
+      const checked = quick.dataset.categories === "all";
+      els.categoryGrid.querySelectorAll('input[type="checkbox"]').forEach((input) => {
+        input.checked = checked;
+      });
+    }
+
     syncUI();
   }
 
@@ -1848,6 +2063,7 @@
 
   renderLevels();
   renderTypes();
+  renderCategories();
   restoreFilters();
   restoreSelectedServer();
   restoreStreamerOptions();
@@ -1871,8 +2087,25 @@
   });
   els.accountClear.addEventListener("click", clearAccountMode);
   els.accountCache.addEventListener("click", useCachedAccount);
+  if (els.accountSync) {
+    els.accountSync.addEventListener("click", (event) => {
+      if (
+        rolling ||
+        accountBusy ||
+        els.accountSync.getAttribute("aria-disabled") === "true"
+      ) {
+        event.preventDefault();
+        return;
+      }
+      setAccountStatus(
+        "已打开授权页面。请登录并完成授权；完成后回到本页，再点「读取账号」刷新港口。",
+        "info",
+      );
+    });
+  }
 
   restoreSavedAccount();
+  refreshOAuthLink(getSelectedServer());
   // 初始化后先同步界面；不额外写入，避免覆盖用户之前保存的筛选。
   syncUI({ save: false });
 })();

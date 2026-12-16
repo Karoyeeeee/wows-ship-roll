@@ -60,7 +60,7 @@
           <option value="na">美服</option>
           <option value="cn">国服</option>
         </select>
-        <input class="account-input" id="accountName" type="text" maxlength="50" placeholder="输入游戏昵称" aria-label="游戏昵称" spellcheck="false">
+        <input class="account-input" id="accountName" type="text" maxlength="50" placeholder="游戏昵称 / 账号 ID" aria-label="游戏昵称或账号 ID" spellcheck="false">
         <button class="account-submit" id="accountSubmit" type="submit">读取账号</button>
         <button class="account-clear" id="accountClear" type="button" aria-label="清除账号并恢复全船池" hidden>清除</button>
       </form>
@@ -70,6 +70,7 @@
           未读取账号 · 当前使用直营服全船池
         </div>
         <button class="account-cache" id="accountCache" type="button" title="使用上次成功读取的本地港口缓存" aria-label="使用上次成功读取的本地港口缓存" hidden>用缓存</button>
+        <a class="account-sync" id="accountSync" target="_blank" rel="noopener noreferrer" title="船池和游戏里不一样？直营服可打开 Wargaming 授权页，刷新 Yuyuko 的账号港口数据；授权完成后回到本页重新读取账号。国服暂不支持网页授权。" aria-label="打开授权页同步船池（需要 Wargaming / Yuyuko 授权）" hidden>同步船池</a>
       </div>
       <div class="account-candidates" id="accountCandidates" role="group" aria-label="账号候选" hidden></div>
     </section>
@@ -106,6 +107,18 @@
             </div>
           </div>
           <div class="type-grid" id="typeGrid" role="group" aria-label="舰种筛选"></div>
+        </section>
+
+        <section class="filter-group" aria-labelledby="categoryTitle">
+          <div class="group-head">
+            <h3 id="categoryTitle">船池类型</h3>
+            <div class="group-tools">
+              <span class="group-hint" id="categorySel">3/3</span>
+              <button class="mini-btn" type="button" data-categories="all">全选</button>
+              <button class="mini-btn" type="button" data-categories="none">清空</button>
+            </div>
+          </div>
+          <div class="category-grid" id="categoryGrid" role="group" aria-label="船池类型筛选"></div>
         </section>
 
         <section class="filter-group" aria-labelledby="attrTitle">
@@ -198,7 +211,7 @@
               </svg>
             </div>
             <h2>下一艘，会是谁？</h2>
-            <p>选好等级、舰种和特殊能力，<br>按下「抽一艘」随机抽取。</p>
+            <p>选好等级、舰种、船池类型和特殊能力，<br>按下「抽一艘」随机抽取。</p>
           </div>
 
           <div class="rolling-state reel-state" id="rollingState" hidden>
@@ -241,6 +254,7 @@
                 <p class="ship-name-en" id="shipEn">—</p>
                 <div class="meta-chips">
                   <span class="meta-chip rarity" id="shipRarity">稀有度 <b id="shipRarityText">—</b></span>
+                  <span class="meta-chip category" id="shipCategory">—</span>
                   <span class="meta-chip" id="shipType">—</span>
                   <span class="meta-chip" id="shipNation">—</span>
                   <span class="meta-chip level" id="shipLevel">—</span>

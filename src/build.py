@@ -49,6 +49,33 @@ EXCLUDED_GROUPS = {
     "demoWithoutStatsPrem-pt",
 }
 
+# 抽船界面的三类船池（银币船 / 金币船 / 特种船）。
+# Yuyuko 的 group 分类是 WG 数据里的内部划组，和玩家常说的三类并非一一对应：
+#   - upgradeable 是科技树银币船；start 新手船；superShip 超战（银币研发）；
+#     earlyAccess 是科技树提前体验、experimental 是试验型，二者都用科技树经济。
+#   - premium 是旧式加值船；special 是普通加值船（金币船）；
+#     specialUnsellable 是绝版、不可出售的金币船。
+#   - ultimate 是 X 级资源/活动特种船。
+# 未知分组仍归入特种船，避免以后新增分组时整池更新直接失败。
+CATEGORY_ORDER = ["silver", "gold", "special"]
+CATEGORY_LABELS = {
+    "silver": "银币船",
+    "gold": "金币船",
+    "special": "特种船",
+}
+CATEGORY_BY_GROUP = {
+    "upgradeable": "silver",
+    "start": "silver",
+    "superShip": "silver",
+    "earlyAccess": "silver",
+    "experimental": "silver",
+    "premium": "gold",
+    "special": "gold",
+    "specialUnsellable": "gold",
+    "ultimate": "special",
+}
+UNKNOWN_GROUP_CATEGORY = "special"
+
 LEVEL_MAX = 11
 TZ = timezone(timedelta(hours=8))
 DIRECT_LABEL = "直营服"
@@ -124,6 +151,8 @@ def build_pool(
         img = clean(rec["img"])
         img_large = img.replace("-medium.png", "-large.png") if "-medium.png" in img else ""
         display_cn = clean(rec.get(name_field)) or clean(rec.get("cn"))
+        group = clean(rec.get("group"))
+        category = CATEGORY_BY_GROUP.get(group, UNKNOWN_GROUP_CATEGORY)
 
         included.append(
             {
@@ -134,7 +163,8 @@ def build_pool(
                 "level": rec["level"],
                 "type": rec.get("type"),
                 "nation": rec.get("nation"),
-                "group": rec.get("group"),
+                "group": group,
+                "category": category,
                 "img": img,
                 "imgLarge": img_large,
                 "rarity": str(rarities.get(idx) or ""),
@@ -161,6 +191,17 @@ def rarity_stats(ships: list[dict]) -> dict[str, int]:
         rarity = ship.get("rarity")
         if rarity:
             counts[rarity] = counts.get(rarity, 0) + 1
+    return counts
+
+
+def category_stats(ships: list[dict]) -> dict[str, int]:
+    counts = {category: 0 for category in CATEGORY_ORDER}
+    for ship in ships:
+        category = ship.get("category")
+        if category in counts:
+            counts[category] += 1
+        else:
+            counts[UNKNOWN_GROUP_CATEGORY] = counts.get(UNKNOWN_GROUP_CATEGORY, 0) + 1
     return counts
 
 
@@ -269,6 +310,20 @@ def main() -> None:
     if bad_lesta:
         raise RuntimeError(f"船池里混入了莱斯塔专属船：{bad_lesta[:5]}")
 
+    unknown_groups = sorted(
+        {
+            ship["group"]
+            for ship in direct_ships + cn_ships
+            if ship.get("group") not in CATEGORY_BY_GROUP
+        }
+    )
+    if unknown_groups:
+        print(
+            "警告：出现未知舰船分组，已归入特种船："
+            + ", ".join(unknown_groups)
+            + "（请检查 CATEGORY_BY_GROUP）"
+        )
+
     direct_meta = ship_db.get("meta", {})
     cn_meta = cn_ship_db.get("meta", {})
     direct_date = date_from_meta(direct_meta)
@@ -290,6 +345,7 @@ def main() -> None:
         "dataDate": direct_date,
         **direct_stats,
         "rarityCounts": rarity_stats(direct_ships),
+        "categoryCounts": category_stats(direct_ships),
         "excluded": direct_excluded,
         "excludeRule": DIRECT_EXCLUDE_RULE,
     }
@@ -304,6 +360,7 @@ def main() -> None:
         "dataDate": cn_date,
         **cn_stats,
         "rarityCounts": rarity_stats(cn_ships),
+        "categoryCounts": category_stats(cn_ships),
         "excluded": cn_excluded,
         "excludeRule": CN_EXCLUDE_RULE,
     }
@@ -364,6 +421,14 @@ def main() -> None:
                 "Legendary": "传奇",
             },
             "rarityNote": "稀有度只做展示，不参与、也不改变任何抽取概率。",
+            "categoryOrder": CATEGORY_ORDER,
+            "categoryLabels": CATEGORY_LABELS,
+            "categoryByGroup": CATEGORY_BY_GROUP,
+            "categoryNotes": {
+                "silver": "科技树、超战、抢先体验、试验型等银币/科技树经济舰船",
+                "gold": "加值船与绝版加值船（金币船）",
+                "special": "X 级资源/活动特种船",
+            },
             "skillPointLimit": 21,
             "equipmentCatalogCount": len(equipment["catalog"]),
             "equipmentShipCount": len(equipment["ships"]),
@@ -416,6 +481,9 @@ def main() -> None:
     )
     print(
         f"稀有度（直营服）: {rarity_stats(direct_ships)}  （国服）: {rarity_stats(cn_ships)}"
+    )
+    print(
+        f"类型（直营服）: {category_stats(direct_ships)}  （国服）: {category_stats(cn_ships)}"
     )
     print(
         f"技能树：{', '.join(f'{name}({sum(len(tier) for tier in tiers)}个)' for name, tiers in skill_trees.items())}"

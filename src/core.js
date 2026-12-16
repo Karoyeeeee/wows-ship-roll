@@ -16,7 +16,7 @@
 
   /**
    * 按筛选条件过滤舰船。
-   * filters.levels / filters.types 传 null/undefined 表示不限；传空数组表示一个都没选。
+   * filters.levels / filters.types / filters.categories 传 null/undefined 表示不限；传空数组表示一个都没选。
    * filters.f / filters.radar 取 'any' | 'yes' | 'no'。
    */
   function filterShips(ships, filters) {
@@ -24,14 +24,17 @@
     const f = filters || {};
     const levels = toSet(f.levels);
     const types = toSet(f.types);
+    const categories = toSet(f.categories);
 
     if (levels && levels.size === 0) return [];
     if (types && types.size === 0) return [];
+    if (categories && categories.size === 0) return [];
 
     return ships.filter((ship) => {
       if (!ship) return false;
       if (levels && !levels.has(ship.level)) return false;
       if (types && !types.has(ship.type)) return false;
+      if (categories && !categories.has(ship.category)) return false;
 
       if (f.f === "yes" && !ship.hasF) return false;
       if (f.f === "no" && ship.hasF) return false;

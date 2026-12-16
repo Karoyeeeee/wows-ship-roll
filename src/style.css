@@ -384,6 +384,7 @@ button {
 
 .account-submit:focus-visible,
 .account-cache:focus-visible,
+.account-sync:focus-visible,
 .account-clear:focus-visible,
 .account-candidate:focus-visible {
   outline: 2px solid var(--cyan);
@@ -431,6 +432,40 @@ button {
   border-color: rgba(243, 202, 108, 0.6);
   color: #fff0c4;
   background: rgba(243, 202, 108, 0.16);
+}
+
+.account-sync {
+  display: inline-flex;
+  flex: none;
+  height: 38px;
+  align-items: center;
+  padding: 0 11px;
+  border: 1px solid rgba(105, 214, 255, 0.3);
+  border-radius: 10px;
+  color: #a9e6ff;
+  background: rgba(105, 214, 255, 0.07);
+  font-size: 11px;
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    border-color 0.18s ease,
+    background 0.18s ease,
+    color 0.18s ease;
+}
+
+.account-sync:hover {
+  border-color: rgba(105, 214, 255, 0.58);
+  color: #e5f9ff;
+  background: rgba(105, 214, 255, 0.14);
+}
+
+.account-sync.is-disabled {
+  pointer-events: none;
+  opacity: 0.5;
+}
+
+.account-sync[hidden] {
+  display: none;
 }
 
 .account-submit:disabled,
@@ -697,6 +732,7 @@ button {
 
 .level-chip,
 .type-chip,
+.category-chip,
 .segmented label {
   position: relative;
   display: block;
@@ -706,6 +742,7 @@ button {
 
 .level-chip input,
 .type-chip input,
+.category-chip input,
 .segmented input {
   position: absolute;
   width: 1px;
@@ -751,6 +788,7 @@ button {
 
 .level-chip input:focus-visible + .chip-face,
 .type-chip input:focus-visible + .chip-face,
+.category-chip input:focus-visible + .chip-face,
 .segmented input:focus-visible + span {
   outline: 2px solid var(--cyan);
   outline-offset: 2px;
@@ -821,6 +859,87 @@ button {
   border-color: rgba(243, 202, 108, 0.36);
   color: var(--gold-strong);
   background: rgba(243, 202, 108, 0.09);
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.category-chip {
+  --cat-rgb: 105, 214, 255;
+  --cat-mark: var(--cyan);
+}
+
+.category-chip[data-category="silver"] {
+  --cat-rgb: 207, 219, 236;
+  --cat-mark: #dbe7f5;
+}
+
+.category-chip[data-category="gold"] {
+  --cat-rgb: 243, 202, 108;
+  --cat-mark: var(--gold);
+}
+
+.category-chip[data-category="special"] {
+  --cat-rgb: 105, 214, 255;
+  --cat-mark: var(--cyan);
+}
+
+.category-chip .chip-face {
+  display: flex;
+  height: 44px;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 0 7px;
+  border: 1px solid rgba(var(--cat-rgb), 0.16);
+  border-radius: 12px;
+  color: #91a6bf;
+  background: rgba(255, 255, 255, 0.02);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+  transition:
+    border-color 0.18s ease,
+    background 0.18s ease,
+    color 0.18s ease,
+    transform 0.18s ease;
+}
+
+.category-chip .cat-mark {
+  flex: none;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--cat-mark);
+  opacity: 0.42;
+  transition:
+    opacity 0.18s ease,
+    box-shadow 0.18s ease;
+}
+
+.category-chip:hover .chip-face {
+  border-color: rgba(var(--cat-rgb), 0.4);
+  color: #e9f1fb;
+  transform: translateY(-1px);
+}
+
+.category-chip input:checked + .chip-face {
+  border-color: rgba(var(--cat-rgb), 0.78);
+  color: #f2f8ff;
+  background: linear-gradient(
+    160deg,
+    rgba(var(--cat-rgb), 0.17),
+    rgba(var(--cat-rgb), 0.04)
+  );
+}
+
+.category-chip input:checked + .chip-face .cat-mark {
+  opacity: 1;
+  box-shadow: 0 0 8px rgba(var(--cat-rgb), 0.55);
 }
 
 .attr-row {
@@ -1811,6 +1930,30 @@ button {
   font-weight: 700;
 }
 
+.meta-chip.category {
+  border-color: rgba(126, 174, 232, 0.22);
+  color: #b3c7df;
+  background: rgba(126, 174, 232, 0.06);
+}
+
+.meta-chip.category-silver {
+  border-color: rgba(207, 219, 236, 0.3);
+  color: #dbe7f5;
+  background: rgba(207, 219, 236, 0.07);
+}
+
+.meta-chip.category-gold {
+  border-color: rgba(243, 202, 108, 0.33);
+  color: #e8cd8d;
+  background: rgba(243, 202, 108, 0.07);
+}
+
+.meta-chip.category-special {
+  border-color: rgba(105, 214, 255, 0.3);
+  color: #9bdfff;
+  background: rgba(105, 214, 255, 0.06);
+}
+
 .ability-line {
   display: flex;
   flex-wrap: wrap;
@@ -2380,6 +2523,7 @@ button {
 
   .account-submit,
   .account-cache,
+  .account-sync,
   .account-clear {
     padding: 0 9px;
   }
@@ -2421,6 +2565,13 @@ button {
     min-width: 27px;
     height: 22px;
     font-size: 10px;
+  }
+
+  .category-chip .chip-face {
+    height: 41px;
+    gap: 5px;
+    padding: 0 4px;
+    font-size: 11px;
   }
 
   .group-tools {
